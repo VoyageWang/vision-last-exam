@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-epithelium-t1-001"
+version = "0.3.0"
+description = "Register continuously reoriented post-gap images and reconstruct 200 lineages and survivor contact changes across eight low-light epithelial movies."
+keywords = ["vle", "D03", "epithelium", "intercalation", "cell-lineage", "mitosis", "extrusion", "registration", "contact-graph"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.20607705"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "384x384"
+video_fps = 10.0
+video_duration_sec = 29.9
+reward_rule = "Binary {0,1}: all eight snapshot and mirror matches exact, circular angle errors ≤2.5°, every fate correct, divisions within ±2 frames and extrusions within ±3 inclusive, all terminal mask hits and all survivor edge sets exact."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
