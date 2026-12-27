@@ -1,0 +1,13 @@
+Source Dataset Attribution & License Notice
+===========================================
+
+This task derives 10 cropped panoramic dental radiographs and 24 diagnostic ROI patches from:
+
+- Dataset: DENTEX Challenge 2023 (Dental Enumeration and Diagnosis on Panoramic X-rays)
+- Creators: Ibrahim Ethem Hamamci, Sezgin Er, Enis Simsar, Atif Emre Yuksel, Sadullah Gultekin, Serife Damla Ozdemir, Kaiyuan Yang, Hongwei Bran Li, Sarthak Pati, Bastian Stadlinger, Alexander Mehl, Mustafa Gundogar, Bjoern Menze
+- Zenodo DOI: https://doi.org/10.5281/zenodo.7812323
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+
+Modifications for benchmark evaluation:
+- Cropped outer device borders/orientation markers ([W//10, 0, W - W//10, H - 90)) and standardized 10 panoramic radiographs to 2048x1024 lossless grayscale PNGs stripped of metadata.
+- Extracted 24 224x224 periapical ROI patches across the 4 clinical pathology classes, applied D4 dihedral transforms and linear intensity windowing, and anonymized filenames.

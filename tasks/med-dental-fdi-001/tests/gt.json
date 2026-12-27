@@ -1,0 +1,389 @@
+{
+  "center_tolerance_px": 25.0,
+  "patches": {
+    "patch_01": {
+      "opg_id": "opg_08",
+      "dihedral_from_opg": "hflip_rot180",
+      "center_xy": [
+        1499.0,
+        497.0
+      ],
+      "tooth_bbox_xywh": [
+        1419.7,
+        385.27,
+        158.64,
+        223.05
+      ],
+      "fdi": 26,
+      "pathology": "caries"
+    },
+    "patch_02": {
+      "opg_id": "opg_07",
+      "dihedral_from_opg": "rot180",
+      "center_xy": [
+        483.0,
+        619.0
+      ],
+      "tooth_bbox_xywh": [
+        398.7,
+        538.73,
+        167.83,
+        161.2
+      ],
+      "fdi": 48,
+      "pathology": "impacted"
+    },
+    "patch_03": {
+      "opg_id": "opg_06",
+      "dihedral_from_opg": "rot90_ccw",
+      "center_xy": [
+        1722.0,
+        472.0
+      ],
+      "tooth_bbox_xywh": [
+        1661.76,
+        373.46,
+        119.97,
+        196.37
+      ],
+      "fdi": 28,
+      "pathology": "deep_caries"
+    },
+    "patch_04": {
+      "opg_id": "opg_02",
+      "dihedral_from_opg": "hflip",
+      "center_xy": [
+        1789.0,
+        545.0
+      ],
+      "tooth_bbox_xywh": [
+        1677.09,
+        464.2,
+        223.61,
+        161.49
+      ],
+      "fdi": 38,
+      "pathology": "impacted"
+    },
+    "patch_05": {
+      "opg_id": "opg_09",
+      "dihedral_from_opg": "rot90_ccw",
+      "center_xy": [
+        1423.0,
+        669.0
+      ],
+      "tooth_bbox_xywh": [
+        1353.94,
+        595.8,
+        138.57,
+        147.0
+      ],
+      "fdi": 36,
+      "pathology": "deep_caries"
+    },
+    "patch_06": {
+      "opg_id": "opg_09",
+      "dihedral_from_opg": "rot270_ccw",
+      "center_xy": [
+        648.0,
+        482.0
+      ],
+      "tooth_bbox_xywh": [
+        598.6,
+        411.77,
+        99.77,
+        139.48
+      ],
+      "fdi": 16,
+      "pathology": "deep_caries"
+    },
+    "patch_07": {
+      "opg_id": "opg_06",
+      "dihedral_from_opg": "hflip",
+      "center_xy": [
+        886.0,
+        713.0
+      ],
+      "tooth_bbox_xywh": [
+        827.04,
+        590.21,
+        117.64,
+        244.78
+      ],
+      "fdi": 44,
+      "pathology": "periapical_lesion"
+    },
+    "patch_08": {
+      "opg_id": "opg_02",
+      "dihedral_from_opg": "hflip_rot180",
+      "center_xy": [
+        569.0,
+        667.0
+      ],
+      "tooth_bbox_xywh": [
+        429.48,
+        554.0,
+        279.51,
+        226.67
+      ],
+      "fdi": 46,
+      "pathology": "caries"
+    },
+    "patch_09": {
+      "opg_id": "opg_04",
+      "dihedral_from_opg": "hflip",
+      "center_xy": [
+        831.0,
+        423.0
+      ],
+      "tooth_bbox_xywh": [
+        753.96,
+        307.06,
+        154.18,
+        231.74
+      ],
+      "fdi": 15,
+      "pathology": "periapical_lesion"
+    },
+    "patch_10": {
+      "opg_id": "opg_10",
+      "dihedral_from_opg": "rot90_ccw",
+      "center_xy": [
+        463.0,
+        620.0
+      ],
+      "tooth_bbox_xywh": [
+        357.36,
+        507.82,
+        210.42,
+        224.68
+      ],
+      "fdi": 47,
+      "pathology": "deep_caries"
+    },
+    "patch_11": {
+      "opg_id": "opg_02",
+      "dihedral_from_opg": "id",
+      "center_xy": [
+        439.0,
+        406.0
+      ],
+      "tooth_bbox_xywh": [
+        350.5,
+        308.5,
+        176.58,
+        194.08
+      ],
+      "fdi": 18,
+      "pathology": "deep_caries"
+    },
+    "patch_12": {
+      "opg_id": "opg_08",
+      "dihedral_from_opg": "id",
+      "center_xy": [
+        1440.0,
+        696.0
+      ],
+      "tooth_bbox_xywh": [
+        1339.49,
+        590.21,
+        201.41,
+        212.19
+      ],
+      "fdi": 36,
+      "pathology": "caries"
+    },
+    "patch_13": {
+      "opg_id": "opg_03",
+      "dihedral_from_opg": "rot270_ccw",
+      "center_xy": [
+        1034.0,
+        763.0
+      ],
+      "tooth_bbox_xywh": [
+        998.03,
+        602.02,
+        72.67,
+        322.16
+      ],
+      "fdi": 31,
+      "pathology": "periapical_lesion"
+    },
+    "patch_14": {
+      "opg_id": "opg_04",
+      "dihedral_from_opg": "hflip_rot270_ccw",
+      "center_xy": [
+        1623.0,
+        651.0
+      ],
+      "tooth_bbox_xywh": [
+        1482.97,
+        562.69,
+        279.84,
+        177.43
+      ],
+      "fdi": 38,
+      "pathology": "impacted"
+    },
+    "patch_15": {
+      "opg_id": "opg_01",
+      "dihedral_from_opg": "hflip_rot270_ccw",
+      "center_xy": [
+        468.0,
+        398.0
+      ],
+      "tooth_bbox_xywh": [
+        345.78,
+        322.99,
+        245.33,
+        149.91
+      ],
+      "fdi": 18,
+      "pathology": "impacted"
+    },
+    "patch_16": {
+      "opg_id": "opg_04",
+      "dihedral_from_opg": "rot270_ccw",
+      "center_xy": [
+        613.0,
+        660.0
+      ],
+      "tooth_bbox_xywh": [
+        523.14,
+        564.14,
+        179.13,
+        191.19
+      ],
+      "fdi": 47,
+      "pathology": "deep_caries"
+    },
+    "patch_17": {
+      "opg_id": "opg_06",
+      "dihedral_from_opg": "id",
+      "center_xy": [
+        720.0,
+        723.0
+      ],
+      "tooth_bbox_xywh": [
+        640.78,
+        598.18,
+        157.74,
+        249.84
+      ],
+      "fdi": 46,
+      "pathology": "periapical_lesion"
+    },
+    "patch_18": {
+      "opg_id": "opg_10",
+      "dihedral_from_opg": "hflip_rot270_ccw",
+      "center_xy": [
+        1578.0,
+        656.0
+      ],
+      "tooth_bbox_xywh": [
+        1480.82,
+        531.77,
+        193.49,
+        249.46
+      ],
+      "fdi": 37,
+      "pathology": "periapical_lesion"
+    },
+    "patch_19": {
+      "opg_id": "opg_05",
+      "dihedral_from_opg": "rot180",
+      "center_xy": [
+        700.0,
+        638.0
+      ],
+      "tooth_bbox_xywh": [
+        598.89,
+        528.66,
+        202.3,
+        218.7
+      ],
+      "fdi": 47,
+      "pathology": "caries"
+    },
+    "patch_20": {
+      "opg_id": "opg_07",
+      "dihedral_from_opg": "hflip_rot90_ccw",
+      "center_xy": [
+        1211.0,
+        788.0
+      ],
+      "tooth_bbox_xywh": [
+        1166.27,
+        662.34,
+        88.6,
+        250.57
+      ],
+      "fdi": 34,
+      "pathology": "periapical_lesion"
+    },
+    "patch_21": {
+      "opg_id": "opg_02",
+      "dihedral_from_opg": "hflip_rot90_ccw",
+      "center_xy": [
+        641.0,
+        436.0
+      ],
+      "tooth_bbox_xywh": [
+        565.24,
+        310.68,
+        151.74,
+        249.84
+      ],
+      "fdi": 16,
+      "pathology": "caries"
+    },
+    "patch_22": {
+      "opg_id": "opg_10",
+      "dihedral_from_opg": "hflip_rot180",
+      "center_xy": [
+        332.0,
+        603.0
+      ],
+      "tooth_bbox_xywh": [
+        242.17,
+        516.18,
+        180.49,
+        173.73
+      ],
+      "fdi": 48,
+      "pathology": "impacted"
+    },
+    "patch_23": {
+      "opg_id": "opg_10",
+      "dihedral_from_opg": "rot180",
+      "center_xy": [
+        1637.0,
+        293.0
+      ],
+      "tooth_bbox_xywh": [
+        1569.11,
+        215.49,
+        135.14,
+        155.35
+      ],
+      "fdi": 28,
+      "pathology": "impacted"
+    },
+    "patch_24": {
+      "opg_id": "opg_04",
+      "dihedral_from_opg": "hflip_rot90_ccw",
+      "center_xy": [
+        1410.0,
+        467.0
+      ],
+      "tooth_bbox_xywh": [
+        1320.77,
+        340.37,
+        178.24,
+        252.74
+      ],
+      "fdi": 26,
+      "pathology": "caries"
+    }
+  }
+}
