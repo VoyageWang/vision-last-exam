@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/forensics-writer-attr-001"
+version = "0.3.0"
+description = "Attribute block-capital and disguised handwriting with unknown scan orientation to the same sixteen writers among twenty-eight natural references"
+keywords = ["vle", "superhuman-vision", "forensics", "writer-identification", "disguised-handwriting", "contour-hinge", "injective-assignment", "scan-orientation", "D12"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D12 Forensics & Authentication"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.1194612"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 60
+image_resolution = "768x512"
+reward_rule = "Binary {0, 1}: 1 only for two complete injections from blockcaps and disguised into the same 16 of 28 natural references with all 32 links correct."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

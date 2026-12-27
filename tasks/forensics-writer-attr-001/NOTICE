@@ -1,0 +1,26 @@
+Source Dataset Attribution & License Notice
+===========================================
+
+This task derives 60 binarized four-fragment handwriting specimens from:
+
+- Dataset: Firemaker image collection for benchmarking forensic writer identification using image-based pattern recognition
+- Creators: Lambert Schomaker (University of Groningen) and Louis Vuurpijl (Radboud University Nijmegen / NICI)
+- Zenodo DOI: https://doi.org/10.5281/zenodo.1194612
+- Published License: Creative Commons Attribution 4.0 International (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)
+- Primary Reference:
+  M. Bulacu, L. Schomaker & L. Vuurpijl (2003), "Writer identification using edge-based directional features,"
+  Proceedings of the 7th International Conference on Document Analysis and Recognition (ICDAR 2003), pp. 937-941.
+
+Modifications for benchmark evaluation:
+- Selected 28 p1-copy-normal references, with p2-copy-upper and p3-copy-forged for 16 of them.
+- Independently rotated and scaled the full pages before cropping interior line fragments;
+  excluded form identifiers and demographic fields.
+- Thresholded and re-spaced fragments, inverted some questioned scans and shuffled each group.
+  Handwriting itself may still be identifying.
+
+Rights caveat: CC BY 4.0 above is the Zenodo record's designation, not an
+independent determination of redistribution rights. The archive README credits
+The International Unipen Foundation (copyright 2000), grants research use,
+prohibits commercial distribution, and asks recipients not to distribute the data
+outside their local research group. Keep this candidate internal to the research
+group pending clarification from the rights holders. No warranty is provided.

@@ -1,0 +1,38 @@
+{
+  "blockcaps_to_natural": {
+    "blockcaps_01": "natural_11",
+    "blockcaps_02": "natural_12",
+    "blockcaps_03": "natural_05",
+    "blockcaps_04": "natural_21",
+    "blockcaps_05": "natural_16",
+    "blockcaps_06": "natural_27",
+    "blockcaps_07": "natural_13",
+    "blockcaps_08": "natural_28",
+    "blockcaps_09": "natural_15",
+    "blockcaps_10": "natural_08",
+    "blockcaps_11": "natural_20",
+    "blockcaps_12": "natural_03",
+    "blockcaps_13": "natural_02",
+    "blockcaps_14": "natural_25",
+    "blockcaps_15": "natural_26",
+    "blockcaps_16": "natural_14"
+  },
+  "disguised_to_natural": {
+    "disguised_01": "natural_26",
+    "disguised_02": "natural_03",
+    "disguised_03": "natural_25",
+    "disguised_04": "natural_14",
+    "disguised_05": "natural_08",
+    "disguised_06": "natural_28",
+    "disguised_07": "natural_27",
+    "disguised_08": "natural_02",
+    "disguised_09": "natural_20",
+    "disguised_10": "natural_11",
+    "disguised_11": "natural_12",
+    "disguised_12": "natural_21",
+    "disguised_13": "natural_15",
+    "disguised_14": "natural_05",
+    "disguised_15": "natural_13",
+    "disguised_16": "natural_16"
+  }
+}
