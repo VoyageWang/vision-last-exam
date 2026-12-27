@@ -1,0 +1,19 @@
+Dataset: Kermany, D., Poon, W., Bawiskar, A., Nehra, N., Davarci, O.,
+Das, G., Vasquez, M., Schaal, S., Raghunathan, R., and Wong, S.
+OCTAVE Dataset: Optical Coherence Tomography Annotated Volume Experiment.
+Zenodo. https://doi.org/10.5281/zenodo.14580071
+
+Paper: Kermany DS et al. Identifying Retinal Features Using a Self-Configuring
+CNN for Clinical Intervention. Invest Ophthalmol Vis Sci. 2025;66(6):55.
+https://doi.org/10.1167/iovs.66.6.55
+
+The OCTAVE authors request research use only and citation of both the
+Zenodo dataset and the article. This benchmark is for research, not clinical use.
+
+Creative Commons Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)
+https://creativecommons.org/licenses/by-sa/4.0/
+The selected images and adapted annotations are distributed under the same
+license. Retain attribution, indicate changes and share adaptations alike.
+Changes: selection and renaming of five volumes, lossless conversion of B-scans
+to grayscale PNG, binary fluid-mask extraction and derived measurements.
+No endorsement by the original authors is implied.
