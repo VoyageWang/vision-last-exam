@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+from decimal import Decimal
 import json
 import math
 from pathlib import Path
@@ -25,6 +26,10 @@ class DuplicateKeyError(ValueError):
     pass
 
 
+def reject_constant(token: str) -> object:
+    raise ValueError(f"non-finite JSON constant: {token!r}")
+
+
 def load_json_reject_duplicates(text: str) -> object:
     def hook(pairs: list[tuple[str, object]]) -> dict[str, object]:
         out: dict[str, object] = {}
@@ -33,13 +38,18 @@ def load_json_reject_duplicates(text: str) -> object:
             if not isinstance(k, str):
                 raise DuplicateKeyError("non-string JSON key")
             tk = k.strip()
-            if k in out or tk in seen_trimmed:
+            if not tk or k in out or tk in seen_trimmed:
                 raise DuplicateKeyError(f"duplicate or whitespace-colliding JSON key: {k!r}")
             out[k] = v
             seen_trimmed.add(tk)
         return out
 
-    return json.loads(text, object_pairs_hook=hook)
+    return json.loads(
+        text,
+        object_pairs_hook=hook,
+        parse_float=Decimal,
+        parse_constant=reject_constant,
+    )
 
 
 def write_verdict(reward_path: Path, report_path: Path, reward: int, payload: dict) -> None:
@@ -47,18 +57,24 @@ def write_verdict(reward_path: Path, report_path: Path, reward: int, payload: di
     report_path.write_text(json.dumps({"reward": int(reward), **payload}, indent=2) + "\n", encoding="utf-8")
 
 
-def parse_xy(val: object) -> tuple[float, float] | None:
+def parse_xy(val: object) -> tuple[Decimal, Decimal] | None:
     if not isinstance(val, list) or len(val) != 2:
         return None
     x, y = val
     if isinstance(x, bool) or isinstance(y, bool):
         return None
-    if not isinstance(x, (int, float)) or not isinstance(y, (int, float)):
+    if not isinstance(x, (int, Decimal)) or not isinstance(y, (int, Decimal)):
         return None
-    fx, fy = float(x), float(y)
-    if not (math.isfinite(fx) and math.isfinite(fy) and 0.0 <= fx < 2048.0 and 0.0 <= fy < 1024.0):
+    try:
+        dx = x if isinstance(x, Decimal) else Decimal(x)
+        dy = y if isinstance(y, Decimal) else Decimal(y)
+    except Exception:
         return None
-    return fx, fy
+    if not (dx.is_finite() and dy.is_finite()):
+        return None
+    if not (Decimal(0) <= dx < Decimal(2048) and Decimal(0) <= dy < Decimal(1024)):
+        return None
+    return dx, dy
 
 
 def main() -> None:
@@ -69,9 +85,10 @@ def main() -> None:
     ap.add_argument("--report", required=True)
     args = ap.parse_args()
 
-    gt = json.loads(Path(args.gt).read_text(encoding="utf-8"))
+    gt = json.loads(Path(args.gt).read_text(encoding="utf-8"), parse_float=Decimal)
     gt_patches: dict[str, dict] = gt["patches"]
-    tol_px = float(gt["center_tolerance_px"])
+    tol_px = Decimal(gt["center_tolerance_px"])
+    tol_px_sq = tol_px * tol_px
     valid_opgs = {f"opg_{i:02d}" for i in range(1, 11)}
     expected_keys = set(gt_patches.keys())
 
@@ -143,10 +160,13 @@ def main() -> None:
 
         o_match = (p_opg == g["opg_id"])
         d_match = (p_dih == g["dihedral_from_opg"])
-        dist = math.hypot(p_xy[0] - g["center_xy"][0], p_xy[1] - g["center_xy"][1])
-        bx, by, bw, bh = g["tooth_bbox_xywh"]
+        dx_err = p_xy[0] - Decimal(g["center_xy"][0])
+        dy_err = p_xy[1] - Decimal(g["center_xy"][1])
+        dist_sq = dx_err * dx_err + dy_err * dy_err
+        dist = math.hypot(float(dx_err), float(dy_err))
+        bx, by, bw, bh = (Decimal(v) for v in g["tooth_bbox_xywh"])
         in_bbox = (bx <= p_xy[0] <= bx + bw) and (by <= p_xy[1] <= by + bh)
-        l_match = o_match and (dist <= tol_px) and in_bbox
+        l_match = o_match and (dist_sq <= tol_px_sq) and in_bbox
         f_match = (p_fdi == g["fdi"])
         c_match = (p_pat == g["pathology"])
 
