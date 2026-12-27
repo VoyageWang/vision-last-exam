@@ -1,0 +1,220 @@
+{
+  "room_mic_rotation_matrix": {
+    "room_1": [
+      [
+        -0.48187156966985356,
+        0.8601796587879978,
+        -0.16700522432329698
+      ],
+      [
+        -0.7785468943736182,
+        -0.3328419741470881,
+        0.532053525039599
+      ],
+      [
+        0.4020752710688704,
+        0.3864028660002827,
+        0.8300772864870246
+      ]
+    ],
+    "room_2": [
+      [
+        -0.12573702419825653,
+        0.9059575103044628,
+        -0.40426623686465124
+      ],
+      [
+        -0.9223792982779829,
+        0.043271398693625035,
+        0.3838541600182459
+      ],
+      [
+        0.3652487246438827,
+        0.4211514876835135,
+        0.8301956357196661
+      ]
+    ]
+  },
+  "videos": {
+    "video_01.mp4": {
+      "audio": "audio_03.wav",
+      "audio_offset_sec": 0.38782115448782406,
+      "bell": {
+        "azimuth_deg": -81.0,
+        "elevation_deg": -33.0
+      },
+      "bell_onset_sec": 1.2,
+      "crop_x0": 1176,
+      "crop_y0": 625,
+      "fan": {
+        "azimuth_deg": 10.43974259187593,
+        "elevation_deg": -36.469776901126345
+      },
+      "room_id": "room_1",
+      "scale_factor": 1.18359,
+      "video_hflipped": true
+    },
+    "video_02.mp4": {
+      "audio": "audio_04.wav",
+      "audio_offset_sec": 0.40146813480146903,
+      "bell": {
+        "azimuth_deg": -53.904765446189316,
+        "elevation_deg": -25.000288013508026
+      },
+      "bell_onset_sec": 1.9,
+      "crop_x0": 1023,
+      "crop_y0": 592,
+      "fan": {
+        "azimuth_deg": 16.0,
+        "elevation_deg": -34.0
+      },
+      "room_id": "room_1",
+      "scale_factor": 1.174007,
+      "video_hflipped": false
+    },
+    "video_03.mp4": {
+      "audio": "audio_10.wav",
+      "audio_offset_sec": 0.9633967300633977,
+      "bell": {
+        "azimuth_deg": -81.0,
+        "elevation_deg": -33.0
+      },
+      "bell_onset_sec": 3.4,
+      "crop_x0": 1151,
+      "crop_y0": 628,
+      "fan": {
+        "azimuth_deg": 10.909094342044114,
+        "elevation_deg": -37.00034663214806
+      },
+      "room_id": "room_1",
+      "scale_factor": 1.048309,
+      "video_hflipped": false
+    },
+    "video_04.mp4": {
+      "audio": "audio_14.wav",
+      "audio_offset_sec": 1.1133133133133146,
+      "bell": {
+        "azimuth_deg": -54.0,
+        "elevation_deg": -24.999999999999996
+      },
+      "bell_onset_sec": 3.3,
+      "crop_x0": 1033,
+      "crop_y0": 594,
+      "fan": {
+        "azimuth_deg": 15.999999999999995,
+        "elevation_deg": -34.0
+      },
+      "room_id": "room_1",
+      "scale_factor": 0.926069,
+      "video_hflipped": true
+    },
+    "video_05.mp4": {
+      "audio": "audio_11.wav",
+      "audio_offset_sec": 1.1732732732732813,
+      "bell": {
+        "azimuth_deg": -39.99999999999999,
+        "elevation_deg": -28.000000000000014
+      },
+      "bell_onset_sec": 3.1,
+      "crop_x0": 977,
+      "crop_y0": 563,
+      "fan": {
+        "azimuth_deg": -97.0,
+        "elevation_deg": -35.00000000000001
+      },
+      "room_id": "room_2",
+      "scale_factor": 0.90861,
+      "video_hflipped": false
+    },
+    "video_06.mp4": {
+      "audio": "audio_01.wav",
+      "audio_offset_sec": 1.1411745078411748,
+      "bell": {
+        "azimuth_deg": -81.0,
+        "elevation_deg": -33.0
+      },
+      "bell_onset_sec": 2.7,
+      "crop_x0": 1163,
+      "crop_y0": 586,
+      "fan": {
+        "azimuth_deg": 10.611113792432882,
+        "elevation_deg": -36.00098622621244
+      },
+      "room_id": "room_1",
+      "scale_factor": 0.93537,
+      "video_hflipped": false
+    },
+    "video_07.mp4": {
+      "audio": "audio_15.wav",
+      "audio_offset_sec": 0.4173840507173878,
+      "bell": {
+        "azimuth_deg": 32.0,
+        "elevation_deg": -31.0
+      },
+      "bell_onset_sec": 1.2,
+      "crop_x0": 782,
+      "crop_y0": 581,
+      "fan": {
+        "azimuth_deg": 61.30302607884459,
+        "elevation_deg": -27.00074555902003
+      },
+      "room_id": "room_2",
+      "scale_factor": 0.90283,
+      "video_hflipped": true
+    },
+    "video_08.mp4": {
+      "audio": "audio_08.wav",
+      "audio_offset_sec": 0.5225225225225216,
+      "bell": {
+        "azimuth_deg": -80.8500174771751,
+        "elevation_deg": -33.00090679654112
+      },
+      "bell_onset_sec": 2.5,
+      "crop_x0": 643,
+      "crop_y0": 578,
+      "fan": {
+        "azimuth_deg": 10.24999524026219,
+        "elevation_deg": -36.00077808719492
+      },
+      "room_id": "room_1",
+      "scale_factor": 0.81273,
+      "video_hflipped": false
+    },
+    "video_09.mp4": {
+      "audio": "audio_16.wav",
+      "audio_offset_sec": 1.2094094094094103,
+      "bell": {
+        "azimuth_deg": 32.00000000000001,
+        "elevation_deg": -30.999999999999993
+      },
+      "bell_onset_sec": 2.5,
+      "crop_x0": 777,
+      "crop_y0": 576,
+      "fan": {
+        "azimuth_deg": 61.0,
+        "elevation_deg": -26.999999999999993
+      },
+      "room_id": "room_2",
+      "scale_factor": 0.83869,
+      "video_hflipped": true
+    },
+    "video_10.mp4": {
+      "audio": "audio_12.wav",
+      "audio_offset_sec": 0.5172839506172835,
+      "bell": {
+        "azimuth_deg": -53.87500416471111,
+        "elevation_deg": -25.00036558464308
+      },
+      "bell_onset_sec": 1.0,
+      "crop_x0": 1017,
+      "crop_y0": 591,
+      "fan": {
+        "azimuth_deg": 15.750004759737802,
+        "elevation_deg": -34.00075855698151
+      },
+      "room_id": "room_1",
+      "scale_factor": 1.257183,
+      "video_hflipped": true
+    }
+  }
+}
