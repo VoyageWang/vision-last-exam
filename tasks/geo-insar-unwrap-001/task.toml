@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/geo-insar-unwrap-001"
+version = "0.3.0"
+description = "Register affine radar views, infer their bands and recover coseismic deformation on three disconnected blocks under speckle, stratified delay and orbital curvature."
+keywords = ["vle", "geodesy", "InSAR", "earthquakes", "phase unwrapping", "registration", "D05"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D05 Civil & Earth Sciences"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "10.5281/zenodo.61133; 10.5281/zenodo.4273765"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 68
+image_resolution = "384x384"
+reward_rule = "Binary: exact pass IDs, bands, 96 cycles and subsidence order; inclusive limits 0.006 per affine entry, 1 px per shift axis, 0.35 rad/km, 1.5 rad, 6.5 mm LOS and 8 mm east/up."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

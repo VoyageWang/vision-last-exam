@@ -1,0 +1,22 @@
+Contains modified Copernicus Sentinel data (2016, 2020).
+
+Petar Marinkovic (PPO.labs) and Yngvar Larsen (Norut), Mapping and analysis
+of the Central Italy Earthquake (2016) with Sentinel-1 A/B interferometry.
+Zenodo, https://doi.org/10.5281/zenodo.61133 — CC0-1.0,
+https://creativecommons.org/publicdomain/zero/1.0/ . ESA SEOM InSARap
+project, contract 4000110680/14/I-BG-InSARap.
+
+Valkaniotis Sotiris, Co-seismic and post-seismic differential Interferograms
+and displacement maps for the 2020 M6.5 Monte Cristo Range, Nevada earthquake.
+Zenodo, https://doi.org/10.5281/zenodo.4273765 — CC-BY-4.0,
+https://creativecommons.org/licenses/by/4.0/ . Processed with SNAP and
+CNR-IREA P-SBAS in the Geohazards Exploitation Platform.
+
+Adaptations: normalized signs and units, resampled and smoothed regional
+coseismic displacement fields, combined sub-swaths across simulated faults,
+and added stabilized reference pads. Simulated multi-wavelength observations
+include affine distortions, quadratic orbit errors, atmospheric delays over
+synthetic relief, phase wrapping, speckle, shadows and branching faults.
+Images were anonymized and relative window statistics derived. These raster
+adaptations are shared under CC-BY-4.0. No endorsement by the original
+authors or data providers is implied.
