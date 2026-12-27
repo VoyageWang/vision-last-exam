@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/med-surgical-dvrk-001"
+version = "0.1.0"
+description = "Track two surgical grippers across cropped binocular recordings and quantify their 3D separation, apparent closest approach and jaw openings."
+keywords = ["vle", "superhuman-vision", "D02", "robotic-surgery", "stereo-endoscopy", "articulated-tracking", "triangulation"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "II. Hyper-Capacity"
+modality = "silent_video"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.15278516"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+video_resolution = "992x320"
+video_fps = 30.0
+video_duration_sec = 4.83
+reward_rule = "binary pass/fail {0, 1}: exact increasing median clearance order and every clip within inclusive 2.5 mm median, 8 px minimum projected gap, 3 mm clearance at that gap, and 8 degrees per jaw"
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

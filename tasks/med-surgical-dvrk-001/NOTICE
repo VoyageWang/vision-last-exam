@@ -1,0 +1,14 @@
+SurgPose, Zijian Wu, University of British Columbia, Zenodo.
+https://doi.org/10.5281/zenodo.15278516
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+Wu, Z., Schmidt, A., Moore, R., Zhou, H., Banks, A., Kazanzides, P., and
+Salcudean, S. E. SurgPose: a Dataset for Articulated Robotic Surgical Tool
+Pose Estimation and Tracking. ICRA 2025. https://arxiv.org/abs/2502.11534
+
+Changes: temporal selection, separate fixed rectangular crops, side-by-side
+packing, silent H.264 encoding, container metadata removal and renaming.
+Calibration and initial annotations were reformatted. Reference measurements
+were derived by triangulation; they are not independent motion capture or
+hardware encoder readings. No endorsement by the original authors is implied.

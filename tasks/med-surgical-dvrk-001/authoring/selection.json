@@ -1,0 +1,46 @@
+{
+  "clip_01": {
+    "source": "R4",
+    "sequence": "000004",
+    "first_frame": 535,
+    "nearest_frame": 15,
+    "query_frame": 29,
+    "angle_sensitivity_deg": [
+      1.5179190359180588,
+      3.287602525936201
+    ]
+  },
+  "clip_02": {
+    "source": "R2",
+    "sequence": "000004",
+    "first_frame": 467,
+    "nearest_frame": 37,
+    "query_frame": 18,
+    "angle_sensitivity_deg": [
+      1.039946200178676,
+      1.8957114442300949
+    ]
+  },
+  "clip_03": {
+    "source": "R6",
+    "sequence": "000002",
+    "first_frame": 376,
+    "nearest_frame": 29,
+    "query_frame": 18,
+    "angle_sensitivity_deg": [
+      1.2757063307742404,
+      0.5459987122096761
+    ]
+  },
+  "clip_04": {
+    "source": "R1",
+    "sequence": "000004",
+    "first_frame": 420,
+    "nearest_frame": 44,
+    "query_frame": 27,
+    "angle_sensitivity_deg": [
+      0.9995628104612813,
+      2.0836810198385614
+    ]
+  }
+}
