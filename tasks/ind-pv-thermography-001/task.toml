@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/ind-pv-thermography-001"
+version = "0.2.0"
+description = "Locate and classify subtle module-level heat signatures in full-field industrial aerial thermograms."
+keywords = ["vle", "D04", "photovoltaics", "infrared", "inspection", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.24282238"
+source_license = "CC-BY-4.0"
+image_count = 17
+image_resolution = "640x512 or 512x640; atlas 536x420"
+reward_rule = "All 16 fields exactly matched one-to-one, same class and center distance at most 8 pixels inclusive; otherwise zero."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
