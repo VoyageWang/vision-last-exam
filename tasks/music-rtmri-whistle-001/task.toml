@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/music-rtmri-whistle-001"
+version = "0.2.0"
+description = "Identify and align whistle glides to independently rotated and reflected vocal-tract MRI movies among same-session distractors, and recover each pitch apex on the movie clock."
+keywords = ["vle", "bioacoustics", "whistle", "vocal-tract", "real-time-mri", "pitch-tracking", "open-set-matching", "D09"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D09 Music & Acoustics"
+capability = "III. Super-Decoding"
+modality = "audio_visual"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.5026872"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = false
+video_resolution = "216x216"
+video_fps = 16.0
+video_duration_sec = 4.50
+reward_rule = "Binary {0, 1}: 1 only for a valid submission with all twelve distinct WAV matches exact, every offset within 0.10 s and every movie-clock pitch peak within 0.12 s inclusive; otherwise 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,62 @@
+{
+  "clip_01": {
+    "audio_id": "audio_06",
+    "audio_offset_sec": 0.48,
+    "peak_pitch_time_sec": 1.43
+  },
+  "clip_02": {
+    "audio_id": "audio_19",
+    "audio_offset_sec": 0.18,
+    "peak_pitch_time_sec": 1.42
+  },
+  "clip_03": {
+    "audio_id": "audio_02",
+    "audio_offset_sec": 1.28,
+    "peak_pitch_time_sec": 2.81
+  },
+  "clip_04": {
+    "audio_id": "audio_05",
+    "audio_offset_sec": 0.74,
+    "peak_pitch_time_sec": 1.58
+  },
+  "clip_05": {
+    "audio_id": "audio_22",
+    "audio_offset_sec": 1.36,
+    "peak_pitch_time_sec": 2.94
+  },
+  "clip_06": {
+    "audio_id": "audio_21",
+    "audio_offset_sec": 0.4,
+    "peak_pitch_time_sec": 1.4
+  },
+  "clip_07": {
+    "audio_id": "audio_20",
+    "audio_offset_sec": 0.67,
+    "peak_pitch_time_sec": 1.36
+  },
+  "clip_08": {
+    "audio_id": "audio_07",
+    "audio_offset_sec": 0.69,
+    "peak_pitch_time_sec": 1.86
+  },
+  "clip_09": {
+    "audio_id": "audio_09",
+    "audio_offset_sec": 1.58,
+    "peak_pitch_time_sec": 2.79
+  },
+  "clip_10": {
+    "audio_id": "audio_10",
+    "audio_offset_sec": 0.2,
+    "peak_pitch_time_sec": 1.32
+  },
+  "clip_11": {
+    "audio_id": "audio_13",
+    "audio_offset_sec": 0.22,
+    "peak_pitch_time_sec": 0.77
+  },
+  "clip_12": {
+    "audio_id": "audio_04",
+    "audio_offset_sec": 1.71,
+    "peak_pitch_time_sec": 3.31
+  }
+}

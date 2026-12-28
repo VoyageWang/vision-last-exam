@@ -1,0 +1,11 @@
+The MRI and whistle recordings are adapted from Michel Belyk, Benjamin Shultz,
+Joao Correia, Deryk Beal and Sonja Kotz, “Whistling shares a common tongue with
+speech: bioacoustics from real-time MRI of the human vocal tract”, Zenodo,
+https://doi.org/10.5281/zenodo.5026872. The source dataset is dedicated to the
+public domain under CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/).
+
+Changes: internal oral crops, contrast and size changes, session clock alignment,
+rotation/reflection, temporal filtering and frame resampling, audio separation,
+bandpass filtering, adaptive noise and envelope suppression, excerpt selection,
+metadata removal, anonymized filenames and derived timing labels. The original
+researchers did not author or endorse this benchmark task.
