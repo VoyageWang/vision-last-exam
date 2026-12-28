@@ -1,0 +1,27 @@
+Source performance, recordings and annotations
+
+Bochen Li, Xinzhao Liu, Karthik Dinesh, Zhiyao Duan, Gaurav Sharma.
+Data from: Creating a multi-track classical music performance dataset for
+multi-modal music analysis: challenges, insights, and applications.
+University of Rochester Multi-track Music Performance (URMP) Dataset.
+Dryad Digital Repository: https://doi.org/10.5061/dryad.ng3r749
+Zenodo deposit: https://doi.org/10.5281/zenodo.5034983
+License as declared by the deposit: CC0 1.0 Universal (CC0-1.0).
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+Reference: B. Li, X. Liu, K. Dinesh, Z. Duan and G. Sharma, "Creating a
+Multi-track Classical Music Performance Dataset for Multi-modal Music
+Analysis: Challenges, Insights, and Applications", IEEE Transactions on
+Multimedia 21(2), 522-535 (2019). https://doi.org/10.1109/TMM.2018.2856090
+
+Subset: 05_Entertainer_tpt_tpt, trumpet track 1 only. The underlying work
+is Scott Joplin's The Entertainer (John Stark & Son, 1902, public domain).
+No score rendering or third-party soundtrack is used. File mirror:
+https://huggingface.co/datasets/Eredis02/URMP/tree/58177a0f0f816e621b3d5d304c5fd1a03c035a86/05_Entertainer_tpt_tpt
+
+Changes: rectangular hand and valve crops rotated 90 degrees counterclockwise;
+four distinct ten-frame excerpts per trial in shuffled panels; synchronized
+excerpts from one isolated recording gain-normalized, summed to mono, faded and ALAC
+encoded. Note timings were localized and frequencies quantized to concert MIDI.
+These are edited trials, not the original ensemble timing. No endorsement by
+the creators, performers or repositories is implied.
