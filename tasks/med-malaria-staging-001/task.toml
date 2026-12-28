@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/med-malaria-staging-001"
+version = "0.2.0"
+description = "Locate and stage infected erythrocytes in full thin-film fields with coexisting stages, stain debris and leukocyte distractors."
+keywords = ["vle", "D02", "malaria", "microscopy", "micro-perception"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D02 Clinical Medicine"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Broad Bioimage Benchmark Collection; GitHub"
+source_id = "BBBC041v1; MP-IDB (10.1007/978-3-030-13835-6_7, b556bddaf3a2bf6c6326eb8c615c467da72212ce)"
+source_license = "CC-BY-NC-SA-3.0 (BBBC041 and composite atlas); MIT (MP-IDB)"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 13
+image_resolution = "1440x1080 or 1080x1440; atlas 480x960"
+reward_rule = "Binary: every field must have a perfect one-to-one stage-preserving match within Euclidean distance <= 30 pixels, with no extra or missing cells."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
