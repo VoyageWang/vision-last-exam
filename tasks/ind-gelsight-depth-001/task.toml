@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [ { source = "/workspace/answer.json", destination = "answer.json" } ]
+
+[task]
+name = "vle/ind-gelsight-depth-001"
+version = "0.2.0"
+description = "Localize 24 clipped spherical contacts in a non-axis-aligned bench frame using tricolor DIGIT tactile images under unknown rotation, reflection and illumination drift."
+keywords = ["vle", "visuotactile", "photometric-stereo", "robot-metrology", "DIGIT", "D04", "ind"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D04 Industrial Engineering"
+capability = "III. Super-Decoding"
+modality = "multi_image"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.18462608"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 36
+image_resolution = "240x320 (12 calibration), 320x320 (24 query)"
+reward_rule = "Binary: all 24 robot positions within 0.22 mm inclusive on each bench axis, and exact increasing bench X order of the 16 specified contacts."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

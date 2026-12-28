@@ -1,0 +1,12 @@
+Sensor imagery and robot measurements adapted from:
+Rohan Kota (2026). 3D Cal Datasets (py3DCal), version 2.0.0. Zenodo.
+https://doi.org/10.5281/zenodo.18462608
+Contributors: Kaival Shah, Gregory Reardon, James Colgate.
+Licensed under Creative Commons Attribution 4.0 International:
+https://creativecommons.org/licenses/by/4.0/
+
+Changes: selected DIGIT captures and planar robot measurements, transformed
+positions into one rigid bench frame, and derived an X-axis order. Applied
+channel-wise illumination drift, optional reflection, rotation and square
+framing to queries. Renamed and re-encoded RGB images without metadata.
+No pretrained weights are included. No endorsement is implied.
