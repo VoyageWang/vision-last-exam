@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-algae-microscopy-001"
+version = "1.0.0"
+description = "Locate and classify microalgal cells in fifteen dense full bright-field fields with coexisting species, dust, debris and channel edges."
+keywords = ["vle", "D03", "algae", "microscopy", "micro-perception", "object detection"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "I. Micro-Perception"
+modality = "multi_image"
+source_platform = "Kaggle; VisAlgae 2023"
+source_id = "marquis03/high-throughput-algae-cell-detection; arXiv:2505.20687"
+source_license = "Apache-2.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 16
+image_resolution = "1440x900 or 900x1440; atlas 480x960"
+reward_rule = "Binary: every field must have a perfect one-to-one class-preserving match within Euclidean distance <= 25 pixels, with no extra or missing cells."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"
