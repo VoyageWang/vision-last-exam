@@ -1,0 +1,39 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/trans-event-intercept-001"
+version = "0.2.0"
+description = "Associate a cued ball across three overlapping real stereo event streams and predict its gate depth, height and arrival from early motion."
+keywords = ["vle", "D06", "transportation", "robotics", "event-camera", "stereo", "trajectory-prediction", "interception", "multi-object-tracking", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D06 Transportation & Aerospace"
+capability = "III. Super-Decoding"
+modality = "silent_video"
+audio_removed = true
+face_policy = "strict_zero_face"
+source_platform = "zenodo"
+source_id = "10.5281/zenodo.7868215"
+source_license = "CC-BY-4.0"
+video_resolution = "768x288"
+video_fps = 50
+video_duration_sec = 63.14
+reward_rule = "Binary: all 16 gate estimates within 20 mm depth, 15 mm height and 6 ms arrival inclusive; all three increasing orders exact and consistent."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

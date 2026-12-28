@@ -1,0 +1,184 @@
+{
+  "model_sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+  "threshold": 0.5,
+  "asset_bytes": 6578870,
+  "clips": {
+    "ref_01.mp4": {
+      "frames": 262,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "c5cfefac414006987d6996fa0a8a20e766e3548d8b7c09496f40923c63dcf604"
+    },
+    "ref_02.mp4": {
+      "frames": 216,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "d7830e86f29b26fac7e50d97b805e81aab51d3e1584e3b71ed74337e2c50de17"
+    },
+    "ref_03.mp4": {
+      "frames": 255,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "5ee27d9aab6a0c8aa7c03ce72b639ca0f8233f1b89b87a4a1e66fa4595e1a684"
+    },
+    "ref_04.mp4": {
+      "frames": 265,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "4e1425db825e7d4777d9ab93b7529657f2c6dd5e318b98cb60076a46711b42ec"
+    },
+    "ref_05.mp4": {
+      "frames": 305,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "2300f81e6c3dab74db0f6de484771f1842f0caec04b59a9972b50ac218c15ea1"
+    },
+    "ref_06.mp4": {
+      "frames": 222,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "a3746103d526ca6323bfcb13d6affb363ea45ec5ca3abbb72f0f5c44af5a0d1f"
+    },
+    "throw_01.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "40916efed4d844b98ed84e0ee73441bf08b020553446f363fdd12e2430dea07a"
+    },
+    "throw_02.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "daddf53440b3314dac1cc12cf0fe3a2052fc35a61568e64ca2863ae84bd08da4"
+    },
+    "throw_03.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "fc439877f57ebf787274a9b2ecc7f3ca9d87ce7730fb122761d646ee3ea53704"
+    },
+    "throw_04.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "337b0575b242c6227990560fddcb29e93193cd25744e967cc0e296d92a41e75a"
+    },
+    "throw_05.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "87c2036c0865d6ce91256e464e1b5adf45d651efb5fa2e365fcfd6c04b2896d6"
+    },
+    "throw_06.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "4ba3f5310b9ff65209d2ea507c75a2cc121225128693d6c7a55b3fd46ba8b8ac"
+    },
+    "throw_07.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "27d62c5529e0085faf40fbf6cf00856101de5e6ab0cd13b139478d5380a13826"
+    },
+    "throw_08.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "a9c2b9d72a0521845abd09fb4ad1ea3fdcc7eb2fe0d8631fec073ee549c01ce8"
+    },
+    "throw_09.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "9037d47de904fed2ced1f5bbf7b7c17497a420cb003c4b7ec38434f4087c5ecf"
+    },
+    "throw_10.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "df29d637abaf6b43d83cb6ce1a10446a200ff03d7f95a64ebda538fbb088f0bb"
+    },
+    "throw_11.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "1ff4e6ff43d73ae622261f2da74eedd37e7bdcc1281149c42653d005f6221819"
+    },
+    "throw_12.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "274ad3bc244aad4d93d3224685ba1ce831c92df4c1e98743400cf1b6a859cefc"
+    },
+    "throw_13.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "a7022100d7a84e053a3af509a3d24447730fe909df52c79c3e03cf5e9b6c242a"
+    },
+    "throw_14.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "ad6ada72b20a417c72e9516bb53ea225d85a175c36b655bbd01e77ea114e3df7"
+    },
+    "throw_15.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "6414764912c1c57a205a415f56b70a1139aa57e2c719fa10a430ed649805b81c"
+    },
+    "throw_16.mp4": {
+      "frames": 102,
+      "faces_1x_2x": [
+        0,
+        0
+      ],
+      "sha256": "fa72ad0241c5cda8be8dde2f86399a18df92d05fffcf11260254687f3748e088"
+    }
+  },
+  "frames": 3157
+}

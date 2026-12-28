@@ -1,0 +1,18 @@
+Adapted from Marco Monforte, Luna Gava, Massimiliano Iacono, Arren Glover
+and Chiara Bartolozzi, Fast Trajectory End-Point Prediction with Event
+Cameras for Reactive Robot Control (2023), real_trajs.zip, Zenodo.
+Source: https://doi.org/10.5281/zenodo.7868215
+License for the source and adapted data: Creative Commons Attribution 4.0
+International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+
+Related publication requested by the depositors: M. Monforte et al.,
+Fast Trajectory End-Point Prediction with Event Cameras for Reactive Robot
+Control, IEEE/CVF CVPR Workshops 2023, pp. 4035–4043.
+
+Changes: selected real paired throws, removed non-visual packets, windowed
+and time-binned the events, resampled sensor apertures through smooth view
+warps, and composited three independent real recordings per query by
+saturating addition. These are not simultaneous physical three-ball trials.
+Encoded silent lossless video and derived local gate readings and orders from
+full event tracks. The gate calibration is a benchmark convention, not an
+original robot calibration. No endorsement by the authors is implied.

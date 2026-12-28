@@ -1,0 +1,229 @@
+{
+  "exact_rgb_frames": 3157,
+  "queries": {
+    "throw_01": {
+      "cue_distances_px": [
+        4.52,
+        23.316,
+        44.876
+      ],
+      "visible_fraction": 0.40503,
+      "near_pass_ms": 27,
+      "separation_LR_px": [
+        2.843,
+        2.493
+      ],
+      "target_rising": false
+    },
+    "throw_02": {
+      "cue_distances_px": [
+        4.665,
+        19.794,
+        40.836
+      ],
+      "visible_fraction": 0.41128,
+      "near_pass_ms": 23,
+      "separation_LR_px": [
+        2.843,
+        1.368
+      ],
+      "target_rising": false
+    },
+    "throw_03": {
+      "cue_distances_px": [
+        1.34,
+        44.663,
+        41.434
+      ],
+      "visible_fraction": 0.36396,
+      "near_pass_ms": 97,
+      "separation_LR_px": [
+        0.446,
+        0.433
+      ],
+      "target_rising": true
+    },
+    "throw_04": {
+      "cue_distances_px": [
+        5.697,
+        56.48,
+        88.901
+      ],
+      "visible_fraction": 0.37757,
+      "near_pass_ms": 77,
+      "separation_LR_px": [
+        4.805,
+        3.746
+      ],
+      "target_rising": true
+    },
+    "throw_05": {
+      "cue_distances_px": [
+        4.724,
+        39.22,
+        92.361
+      ],
+      "visible_fraction": 0.4702,
+      "near_pass_ms": 61,
+      "separation_LR_px": [
+        2.709,
+        3.011
+      ],
+      "target_rising": true
+    },
+    "throw_06": {
+      "cue_distances_px": [
+        5.226,
+        25.887,
+        31.082
+      ],
+      "visible_fraction": 0.42596,
+      "near_pass_ms": 89,
+      "separation_LR_px": [
+        2.84,
+        1.129
+      ],
+      "target_rising": true
+    },
+    "throw_07": {
+      "cue_distances_px": [
+        2.541,
+        40.772,
+        77.985
+      ],
+      "visible_fraction": 0.41227,
+      "near_pass_ms": 83,
+      "separation_LR_px": [
+        2.283,
+        1.935
+      ],
+      "target_rising": true
+    },
+    "throw_08": {
+      "cue_distances_px": [
+        4.772,
+        21.603,
+        60.036
+      ],
+      "visible_fraction": 0.35147,
+      "near_pass_ms": 21,
+      "separation_LR_px": [
+        1.474,
+        1.438
+      ],
+      "target_rising": false
+    },
+    "throw_09": {
+      "cue_distances_px": [
+        5.853,
+        38.044,
+        68.22
+      ],
+      "visible_fraction": 0.45129,
+      "near_pass_ms": 57,
+      "separation_LR_px": [
+        0.434,
+        0.68
+      ],
+      "target_rising": true
+    },
+    "throw_10": {
+      "cue_distances_px": [
+        3.345,
+        40.797,
+        78.475
+      ],
+      "visible_fraction": 0.38202,
+      "near_pass_ms": 41,
+      "separation_LR_px": [
+        4.466,
+        4.157
+      ],
+      "target_rising": false
+    },
+    "throw_11": {
+      "cue_distances_px": [
+        5.08,
+        20.723,
+        46.396
+      ],
+      "visible_fraction": 0.42518,
+      "near_pass_ms": 25,
+      "separation_LR_px": [
+        2.214,
+        2.236
+      ],
+      "target_rising": false
+    },
+    "throw_12": {
+      "cue_distances_px": [
+        5.336,
+        25.755,
+        30.679
+      ],
+      "visible_fraction": 0.30954,
+      "near_pass_ms": 21,
+      "separation_LR_px": [
+        2.534,
+        4.037
+      ],
+      "target_rising": false
+    },
+    "throw_13": {
+      "cue_distances_px": [
+        4.693,
+        19.147,
+        56.818
+      ],
+      "visible_fraction": 0.3902,
+      "near_pass_ms": 23,
+      "separation_LR_px": [
+        4.795,
+        4.489
+      ],
+      "target_rising": false
+    },
+    "throw_14": {
+      "cue_distances_px": [
+        4.285,
+        48.102,
+        56.361
+      ],
+      "visible_fraction": 0.41083,
+      "near_pass_ms": 77,
+      "separation_LR_px": [
+        3.875,
+        4.957
+      ],
+      "target_rising": true
+    },
+    "throw_15": {
+      "cue_distances_px": [
+        5.524,
+        42.089,
+        36.063
+      ],
+      "visible_fraction": 0.37164,
+      "near_pass_ms": 37,
+      "separation_LR_px": [
+        3.494,
+        3.992
+      ],
+      "target_rising": false
+    },
+    "throw_16": {
+      "cue_distances_px": [
+        5.463,
+        34.779,
+        67.995
+      ],
+      "visible_fraction": 0.37327,
+      "near_pass_ms": 99,
+      "separation_LR_px": [
+        4.208,
+        3.237
+      ],
+      "target_rising": true
+    }
+  }
+}

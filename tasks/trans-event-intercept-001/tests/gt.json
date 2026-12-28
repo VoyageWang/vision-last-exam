@@ -1,0 +1,138 @@
+{
+  "throws": {
+    "throw_01": {
+      "Y_mm": 1274.71,
+      "Z_mm": 92.97,
+      "t_hit_ms": 415.53
+    },
+    "throw_02": {
+      "Y_mm": 1206.12,
+      "Z_mm": 99.52,
+      "t_hit_ms": 421.58
+    },
+    "throw_03": {
+      "Y_mm": 1282.45,
+      "Z_mm": 29.16,
+      "t_hit_ms": 462.64
+    },
+    "throw_04": {
+      "Y_mm": 1349.64,
+      "Z_mm": -11.29,
+      "t_hit_ms": 487.54
+    },
+    "throw_05": {
+      "Y_mm": 1264.29,
+      "Z_mm": 61.73,
+      "t_hit_ms": 402.31
+    },
+    "throw_06": {
+      "Y_mm": 1111.56,
+      "Z_mm": 149.07,
+      "t_hit_ms": 387.28
+    },
+    "throw_07": {
+      "Y_mm": 1299.8,
+      "Z_mm": 45.4,
+      "t_hit_ms": 437.8
+    },
+    "throw_08": {
+      "Y_mm": 1216.62,
+      "Z_mm": 40.2,
+      "t_hit_ms": 477.09
+    },
+    "throw_09": {
+      "Y_mm": 1232.39,
+      "Z_mm": 66.0,
+      "t_hit_ms": 417.99
+    },
+    "throw_10": {
+      "Y_mm": 1242.47,
+      "Z_mm": 106.97,
+      "t_hit_ms": 424.0
+    },
+    "throw_11": {
+      "Y_mm": 1278.32,
+      "Z_mm": 125.32,
+      "t_hit_ms": 382.46
+    },
+    "throw_12": {
+      "Y_mm": 1260.23,
+      "Z_mm": -78.83,
+      "t_hit_ms": 543.05
+    },
+    "throw_13": {
+      "Y_mm": 1315.14,
+      "Z_mm": 70.83,
+      "t_hit_ms": 429.04
+    },
+    "throw_14": {
+      "Y_mm": 1290.06,
+      "Z_mm": 56.53,
+      "t_hit_ms": 450.66
+    },
+    "throw_15": {
+      "Y_mm": 1223.61,
+      "Z_mm": 73.68,
+      "t_hit_ms": 440.71
+    },
+    "throw_16": {
+      "Y_mm": 1201.66,
+      "Z_mm": 86.16,
+      "t_hit_ms": 432.35
+    }
+  },
+  "depth_order": [
+    "throw_06",
+    "throw_16",
+    "throw_02",
+    "throw_08",
+    "throw_15",
+    "throw_09",
+    "throw_10",
+    "throw_12",
+    "throw_05",
+    "throw_01",
+    "throw_11",
+    "throw_03",
+    "throw_14",
+    "throw_07",
+    "throw_13",
+    "throw_04"
+  ],
+  "height_order": [
+    "throw_12",
+    "throw_04",
+    "throw_03",
+    "throw_08",
+    "throw_07",
+    "throw_14",
+    "throw_05",
+    "throw_09",
+    "throw_13",
+    "throw_15",
+    "throw_16",
+    "throw_01",
+    "throw_02",
+    "throw_10",
+    "throw_11",
+    "throw_06"
+  ],
+  "arrival_order": [
+    "throw_11",
+    "throw_06",
+    "throw_05",
+    "throw_01",
+    "throw_09",
+    "throw_02",
+    "throw_10",
+    "throw_13",
+    "throw_16",
+    "throw_07",
+    "throw_15",
+    "throw_14",
+    "throw_03",
+    "throw_08",
+    "throw_04",
+    "throw_12"
+  ]
+}
