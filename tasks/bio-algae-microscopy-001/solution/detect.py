@@ -1,12 +1,14 @@
 """Deterministic microalgae field reader. Uses only delivered pixels."""
 import json
+import os
 from pathlib import Path
 
 import cv2
 import numpy as np
 
-ASSETS = Path('/workspace/assets')
-OUT = Path('/workspace/answer.json')
+WORKSPACE = Path(os.environ.get('VLE_WORKSPACE_DIR', '/workspace'))
+ASSETS = WORKSPACE / 'assets' if (WORKSPACE / 'assets').is_dir() else WORKSPACE
+OUT = WORKSPACE / 'answer.json'
 
 
 def classify(area, rg, gb):

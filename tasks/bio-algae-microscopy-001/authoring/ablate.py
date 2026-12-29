@@ -27,7 +27,7 @@ def verify(raw):
         src = (TASK/'tests/evaluate.py').read_text()
         src = src.replace("REFERENCE = Path(__file__).with_name('reference.json')",
                           "REFERENCE = Path(%r)" % str(TASK/'tests/reference.json'))
-        src = src.replace("ROOT = Path('/workspace')", "ROOT = Path(%r)" % str(root))
+        src = src.replace("ROOT = Path(os.environ.get('VLE_WORKSPACE_DIR', '/workspace'))", "ROOT = Path(%r)" % str(root))
         exec(compile(src, 'evaluate.py', 'exec'), ns)
         try:
             return int(bool(ns['grade'](root)))

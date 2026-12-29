@@ -1,14 +1,15 @@
 """Offline, all-or-nothing assignment of species-labelled cell centers."""
 import json
+import os
 from decimal import Decimal
 from fractions import Fraction
 from pathlib import Path
 from struct import unpack
 
 
-ROOT = Path('/workspace')
+ROOT = Path(os.environ.get('VLE_WORKSPACE_DIR', '/workspace'))
 REFERENCE = Path(__file__).with_name('reference.json')
-REWARD = Path('/logs/verifier/reward.txt')
+REWARD = Path(os.environ.get('VLE_LOG_DIR', '/logs/verifier')) / 'reward.txt'
 TOLERANCE = 25
 
 
@@ -70,8 +71,9 @@ def grade(root):
     truth = load(REFERENCE)
     if not isinstance(pred, dict) or set(pred) != set(truth):
         return False
+    assets_dir = root / 'assets' if (root / 'assets').is_dir() else root
     for name, ref in truth.items():
-        with (root / 'assets' / name).open('rb') as image:
+        with (assets_dir / name).open('rb') as image:
             w, h = unpack('>II', image.read(24)[16:24])
         if not match(pred[name], ref, w, h):
             return False

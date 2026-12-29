@@ -42,12 +42,12 @@ def d4(img, pts, k, flip):
     return np.ascontiguousarray(img), pts
 
 
-def build_fields(seed=20261228):
+def build_fields(seed=20261228, order_seed=20261229):
     ASSETS.mkdir(parents=True, exist_ok=True)
     rng = np.random.default_rng(seed)
-    ref = {}
+    items = []
     mind = 1e9
-    for i, stem in enumerate(STEMS, 1):
+    for stem in STEMS:
         im = cv2.imread(str(RAW / f'algae/test/test/images/{stem}.jpg'))
         im = cv2.resize(im, (W, H), interpolation=cv2.INTER_AREA)
         gt = read_gt(stem)
@@ -55,16 +55,23 @@ def build_fields(seed=20261228):
         k = int(rng.integers(4))
         flip = bool(rng.integers(2))
         out, tp = d4(im, pts, k, flip)
-        name = f'field_{i:02d}.png'
         ok, buf = cv2.imencode('.png', out, [cv2.IMWRITE_PNG_COMPRESSION, 9])
         assert ok
-        (ASSETS / name).write_bytes(buf.tobytes())
-        ref[name] = [dict(x=round(float(x), 2), y=round(float(y), 2),
-                          **{'class': NAMES[c]}) for (c, _, _), (x, y) in zip(gt, tp)]
+        entries = [dict(x=round(float(x), 2), y=round(float(y), 2),
+                        **{'class': NAMES[c]}) for (c, _, _), (x, y) in zip(gt, tp)]
         d = np.linalg.norm(tp[:, None] - tp[None], axis=2)
         np.fill_diagonal(d, 1e9)
         mind = min(mind, float(d.min()))
-        print(name, stem, out.shape, len(gt), 'k', k, 'flip', flip)
+        items.append((stem, out.shape, len(gt), k, flip, buf.tobytes(), entries))
+
+    perm = np.random.default_rng(order_seed).permutation(len(items)).tolist()
+    ref = {}
+    for i, j in enumerate(perm, 1):
+        stem, shape, cnt, k, flip, png_bytes, entries = items[j]
+        name = f'field_{i:02d}.png'
+        (ASSETS / name).write_bytes(png_bytes)
+        ref[name] = entries
+        print(name, stem, shape, cnt, 'k', k, 'flip', flip)
     (TASK / 'tests').mkdir(exist_ok=True)
     (TASK / 'tests/reference.json').write_text(json.dumps(ref, indent=1) + '\n')
     print('min center distance', round(mind, 1))
