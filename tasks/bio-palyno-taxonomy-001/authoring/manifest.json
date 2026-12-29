@@ -1,0 +1,3609 @@
+{
+ "seeds": {
+  "taxon_map": 20261230,
+  "split": 20261231,
+  "three_taxa_seed": 20261232,
+  "query_order": 20261232
+ },
+ "thresholds": {
+  "min_dom_frac": 0.08,
+  "max_dom_frac": 0.62,
+  "min_dominance": 0.65,
+  "max_aspect": 2.4,
+  "min_laplacian_var": 150.0,
+  "min_fg_std": 22.0,
+  "min_maxdim_src": 0.45,
+  "dedup_hp_corr": 0.5,
+  "size": 512,
+  "margin": 0.86,
+  "bg_level": 240.0
+ },
+ "taxon_map": {
+  "taxon_19": "Alisporites",
+  "taxon_01": "Platysaccus",
+  "taxon_14": "Protohaploxypinus",
+  "taxon_07": "Lueckisporites",
+  "taxon_16": "Limitisporites",
+  "taxon_18": "Lunatisporites",
+  "taxon_06": "Striatopodocarpites",
+  "taxon_05": "Striatoabieites",
+  "taxon_04": "Vittatina",
+  "taxon_11": "Pakhapites",
+  "taxon_03": "Staurosaccites",
+  "taxon_17": "Ephedripites_Equisetosporites",
+  "taxon_10": "Scheuringipollenites",
+  "taxon_20": "Vesicaspora",
+  "taxon_02": "Caheniasaccites",
+  "taxon_08": "Cannanoropollis",
+  "taxon_13": "Potonieisporites",
+  "taxon_12": "Falcisporites",
+  "taxon_09": "Cf_Ibisporites",
+  "taxon_15": "Corisaccites"
+ },
+ "reference": {
+  "taxon_19/ref_01.jpg": {
+   "taxon": "taxon_19",
+   "source": "Alisporites_025.jpg",
+   "source_taxon": "Alisporites",
+   "sha256": "2ef8555c6dec9a4f250b60cf6a87c22134bc782181d3878ff2e419cfffab2296",
+   "bytes": 107063,
+   "quality": {
+    "ok": true,
+    "dom": 0.297,
+    "domfrac": 1.0,
+    "ar": 1.63,
+    "lap": 525.5,
+    "fgstd": 38.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     717,
+     503
+    ],
+    "bbox": [
+     0,
+     0,
+     717,
+     498
+    ],
+    "scale": 0.6141,
+    "bg": [
+     250.0,
+     216.0,
+     166.0
+    ]
+   }
+  },
+  "taxon_19/ref_02.jpg": {
+   "taxon": "taxon_19",
+   "source": "Alisporites_030.jpg",
+   "source_taxon": "Alisporites",
+   "sha256": "c5efd636910964a201d1c39158a83510445abb7263a31647c55e23189e3f6b96",
+   "bytes": 83321,
+   "quality": {
+    "ok": true,
+    "dom": 0.172,
+    "domfrac": 0.96,
+    "ar": 1.97,
+    "lap": 553.8,
+    "fgstd": 37.4,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     811,
+     423
+    ],
+    "bbox": [
+     8,
+     0,
+     803,
+     409
+    ],
+    "scale": 0.5483,
+    "bg": [
+     245.0,
+     239.0,
+     211.0
+    ]
+   }
+  },
+  "taxon_19/ref_03.jpg": {
+   "taxon": "taxon_19",
+   "source": "Alisporites_018.jpg",
+   "source_taxon": "Alisporites",
+   "sha256": "7ec1602a9335786ba65b8ad95b0486fe48be28e7e510b30cdcce92d988161522",
+   "bytes": 80811,
+   "quality": {
+    "ok": true,
+    "dom": 0.22,
+    "domfrac": 0.99,
+    "ar": 1.84,
+    "lap": 339.7,
+    "fgstd": 31.2,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     511,
+     353
+    ],
+    "bbox": [
+     11,
+     8,
+     494,
+     283
+    ],
+    "scale": 0.8913,
+    "bg": [
+     250.0,
+     226.0,
+     180.0
+    ]
+   }
+  },
+  "taxon_01/ref_01.jpg": {
+   "taxon": "taxon_01",
+   "source": "Platysaccus_029.jpg",
+   "source_taxon": "Platysaccus",
+   "sha256": "d4efee68be9859d0f09afe5584bd07f06022a1d52a2cc5e3ee2f4a199961444f",
+   "bytes": 138066,
+   "quality": {
+    "ok": true,
+    "dom": 0.498,
+    "domfrac": 1.0,
+    "ar": 1.09,
+    "lap": 547.6,
+    "fgstd": 50.0,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     817,
+     749
+    ],
+    "bbox": [
+     0,
+     0,
+     817,
+     749
+    ],
+    "scale": 0.5389,
+    "bg": [
+     204.0,
+     166.0,
+     134.0
+    ]
+   }
+  },
+  "taxon_01/ref_02.jpg": {
+   "taxon": "taxon_01",
+   "source": "Platysaccus_013.jpg",
+   "source_taxon": "Platysaccus",
+   "sha256": "db681bbdb1055422f4e88840fdc31ace40655d2623f7c0ee88e718766ad0330f",
+   "bytes": 85659,
+   "quality": {
+    "ok": true,
+    "dom": 0.357,
+    "domfrac": 1.0,
+    "ar": 1.46,
+    "lap": 362.5,
+    "fgstd": 57.5,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     775,
+     531
+    ],
+    "bbox": [
+     0,
+     0,
+     775,
+     531
+    ],
+    "scale": 0.5682,
+    "bg": [
+     251.0,
+     252.0,
+     244.0
+    ]
+   }
+  },
+  "taxon_01/ref_03.jpg": {
+   "taxon": "taxon_01",
+   "source": "Platysaccus_022.jpg",
+   "source_taxon": "Platysaccus",
+   "sha256": "3715e96dee86d2305a2b76962313e0e89d3625c41e71d76d694e7373b56e3268",
+   "bytes": 106798,
+   "quality": {
+    "ok": true,
+    "dom": 0.356,
+    "domfrac": 0.98,
+    "ar": 1.35,
+    "lap": 447.1,
+    "fgstd": 41.4,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     685,
+     563
+    ],
+    "bbox": [
+     0,
+     0,
+     681,
+     527
+    ],
+    "scale": 0.6466,
+    "bg": [
+     252.0,
+     252.0,
+     232.0
+    ]
+   }
+  },
+  "taxon_14/ref_01.jpg": {
+   "taxon": "taxon_14",
+   "source": "Protohaploxypinus_110.jpg",
+   "source_taxon": "Protohaploxypinus",
+   "sha256": "a3e8f0598b3c3b592dbe326a9226b2b6a3a0f1cf39ef4cc2cdc4e53633097b6a",
+   "bytes": 123060,
+   "quality": {
+    "ok": true,
+    "dom": 0.206,
+    "domfrac": 0.97,
+    "ar": 1.53,
+    "lap": 1493.4,
+    "fgstd": 33.9,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1259,
+     753
+    ],
+    "bbox": [
+     0,
+     0,
+     1259,
+     753
+    ],
+    "scale": 0.3497,
+    "bg": [
+     207.0,
+     182.0,
+     162.0
+    ]
+   }
+  },
+  "taxon_14/ref_02.jpg": {
+   "taxon": "taxon_14",
+   "source": "Protohaploxypinus_002.jpg",
+   "source_taxon": "Protohaploxypinus",
+   "sha256": "439a4a93e68b47ca9dd9b98cb4b5758ef540ea8f618b44fa95d17131c7cc2651",
+   "bytes": 115713,
+   "quality": {
+    "ok": true,
+    "dom": 0.294,
+    "domfrac": 0.94,
+    "ar": 1.43,
+    "lap": 715.1,
+    "fgstd": 39.4,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     577,
+     489
+    ],
+    "bbox": [
+     8,
+     6,
+     569,
+     421
+    ],
+    "scale": 0.7738,
+    "bg": [
+     237.0,
+     224.0,
+     196.0
+    ]
+   }
+  },
+  "taxon_14/ref_03.jpg": {
+   "taxon": "taxon_14",
+   "source": "Protohaploxypinus_076.jpg",
+   "source_taxon": "Protohaploxypinus",
+   "sha256": "3f8f55974731c0d41d8010b87b8dd6fde0b05d447bce92c19fa00df52d142e81",
+   "bytes": 103831,
+   "quality": {
+    "ok": true,
+    "dom": 0.284,
+    "domfrac": 0.99,
+    "ar": 1.6,
+    "lap": 890.1,
+    "fgstd": 46.7,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     981,
+     675
+    ],
+    "bbox": [
+     3,
+     36,
+     973,
+     627
+    ],
+    "scale": 0.4525,
+    "bg": [
+     250.0,
+     240.0,
+     201.0
+    ]
+   }
+  },
+  "taxon_07/ref_01.jpg": {
+   "taxon": "taxon_07",
+   "source": "Lueckisporites_038.jpg",
+   "source_taxon": "Lueckisporites",
+   "sha256": "0b3635956ea9dfa46615af11532840dfc17b6bfad85b1008c8a3ea329b0d5370",
+   "bytes": 107837,
+   "quality": {
+    "ok": true,
+    "dom": 0.336,
+    "domfrac": 1.0,
+    "ar": 1.48,
+    "lap": 420.3,
+    "fgstd": 37.1,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     817,
+     581
+    ],
+    "bbox": [
+     0,
+     0,
+     817,
+     581
+    ],
+    "scale": 0.5389,
+    "bg": [
+     250.0,
+     241.0,
+     196.0
+    ]
+   }
+  },
+  "taxon_07/ref_02.jpg": {
+   "taxon": "taxon_07",
+   "source": "Lueckisporites_062.jpg",
+   "source_taxon": "Lueckisporites",
+   "sha256": "914c514cc3e192d4895772ee9f4a32f1d54a841c0e92f3065a12f8e0bd482f4a",
+   "bytes": 130801,
+   "quality": {
+    "ok": true,
+    "dom": 0.376,
+    "domfrac": 1.0,
+    "ar": 1.35,
+    "lap": 630.8,
+    "fgstd": 37.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     979,
+     761
+    ],
+    "bbox": [
+     0,
+     0,
+     979,
+     761
+    ],
+    "scale": 0.4498,
+    "bg": [
+     213.0,
+     206.0,
+     184.0
+    ]
+   }
+  },
+  "taxon_07/ref_03.jpg": {
+   "taxon": "taxon_07",
+   "source": "Lueckisporites_025.jpg",
+   "source_taxon": "Lueckisporites",
+   "sha256": "b41d9c877829e7bbd5e736f9c4bb1f73112b75241c7a6550e519d0d13a97b9fe",
+   "bytes": 121513,
+   "quality": {
+    "ok": true,
+    "dom": 0.316,
+    "domfrac": 0.96,
+    "ar": 1.3,
+    "lap": 450.8,
+    "fgstd": 49.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     567,
+     456
+    ],
+    "bbox": [
+     0,
+     0,
+     567,
+     456
+    ],
+    "scale": 0.7766,
+    "bg": [
+     210.0,
+     202.0,
+     175.0
+    ]
+   }
+  },
+  "taxon_16/ref_01.jpg": {
+   "taxon": "taxon_16",
+   "source": "Limitisporites_178.jpg",
+   "source_taxon": "Limitisporites",
+   "sha256": "e46c397495692a82c9a4b6891012325fa49b27c296228d677a52cb16535f8014",
+   "bytes": 110698,
+   "quality": {
+    "ok": true,
+    "dom": 0.297,
+    "domfrac": 0.95,
+    "ar": 1.53,
+    "lap": 1188.7,
+    "fgstd": 49.4,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     861,
+     593
+    ],
+    "bbox": [
+     1,
+     0,
+     852,
+     593
+    ],
+    "scale": 0.5168,
+    "bg": [
+     246.0,
+     245.0,
+     245.0
+    ]
+   }
+  },
+  "taxon_16/ref_02.jpg": {
+   "taxon": "taxon_16",
+   "source": "Limitisporites_125.jpg",
+   "source_taxon": "Limitisporites",
+   "sha256": "aac1a1a4bf47c9c3c01656f88923520a759b9a2b7e9fad7aa122247b8b2d5b7e",
+   "bytes": 102150,
+   "quality": {
+    "ok": true,
+    "dom": 0.475,
+    "domfrac": 1.0,
+    "ar": 1.08,
+    "lap": 170.2,
+    "fgstd": 36.2,
+    "maxdim": 0.98
+   },
+   "meta": {
+    "src_wh": [
+     849,
+     779
+    ],
+    "bbox": [
+     9,
+     6,
+     832,
+     758
+    ],
+    "scale": 0.5292,
+    "bg": [
+     252.0,
+     252.0,
+     236.0
+    ]
+   }
+  },
+  "taxon_16/ref_03.jpg": {
+   "taxon": "taxon_16",
+   "source": "Limitisporites_040.jpg",
+   "source_taxon": "Limitisporites",
+   "sha256": "f7ccabb45e41ea336e8b73d88aad869093867ab54990592086664958753efcc8",
+   "bytes": 150487,
+   "quality": {
+    "ok": true,
+    "dom": 0.3,
+    "domfrac": 0.92,
+    "ar": 1.24,
+    "lap": 928.7,
+    "fgstd": 35.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     865,
+     757
+    ],
+    "bbox": [
+     12,
+     0,
+     853,
+     757
+    ],
+    "scale": 0.5162,
+    "bg": [
+     237.0,
+     241.0,
+     219.0
+    ]
+   }
+  },
+  "taxon_18/ref_01.jpg": {
+   "taxon": "taxon_18",
+   "source": "Lunatisporites_037.jpg",
+   "source_taxon": "Lunatisporites",
+   "sha256": "fb525b10c88c0ff33685c576142f14533c7d677a46cde67c9cf3c050a75c9963",
+   "bytes": 131471,
+   "quality": {
+    "ok": true,
+    "dom": 0.342,
+    "domfrac": 0.97,
+    "ar": 1.39,
+    "lap": 858.9,
+    "fgstd": 33.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1143,
+     861
+    ],
+    "bbox": [
+     0,
+     0,
+     1134,
+     861
+    ],
+    "scale": 0.3883,
+    "bg": [
+     240.0,
+     244.0,
+     226.0
+    ]
+   }
+  },
+  "taxon_18/ref_02.jpg": {
+   "taxon": "taxon_18",
+   "source": "Lunatisporites_023.jpg",
+   "source_taxon": "Lunatisporites",
+   "sha256": "30ca75c0475df39698fd3199d4c43e6e35f328c19862beb7e0ae69926998fbe1",
+   "bytes": 98762,
+   "quality": {
+    "ok": true,
+    "dom": 0.316,
+    "domfrac": 1.0,
+    "ar": 1.54,
+    "lap": 435.5,
+    "fgstd": 46.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     801,
+     543
+    ],
+    "bbox": [
+     0,
+     4,
+     801,
+     529
+    ],
+    "scale": 0.5497,
+    "bg": [
+     249.0,
+     234.0,
+     198.0
+    ]
+   }
+  },
+  "taxon_18/ref_03.jpg": {
+   "taxon": "taxon_18",
+   "source": "Lunatisporites_044.jpg",
+   "source_taxon": "Lunatisporites",
+   "sha256": "d35698344f5d8dea8dc1a4620c43018499b2e18b0f964307e28d7d13a428f3d7",
+   "bytes": 113310,
+   "quality": {
+    "ok": true,
+    "dom": 0.354,
+    "domfrac": 1.0,
+    "ar": 1.55,
+    "lap": 488.7,
+    "fgstd": 35.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     854,
+     570
+    ],
+    "bbox": [
+     0,
+     0,
+     854,
+     570
+    ],
+    "scale": 0.5156,
+    "bg": [
+     229.0,
+     216.0,
+     201.0
+    ]
+   }
+  },
+  "taxon_06/ref_01.jpg": {
+   "taxon": "taxon_06",
+   "source": "Striatopodocarpites_010.jpg",
+   "source_taxon": "Striatopodocarpites",
+   "sha256": "5fa317ee8d57153ac39732c59252fc5c149213dfc64e228f14087ed425be7b36",
+   "bytes": 86727,
+   "quality": {
+    "ok": true,
+    "dom": 0.305,
+    "domfrac": 1.0,
+    "ar": 1.68,
+    "lap": 489.9,
+    "fgstd": 44.2,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     889,
+     547
+    ],
+    "bbox": [
+     4,
+     4,
+     880,
+     542
+    ],
+    "scale": 0.5004,
+    "bg": [
+     243.0,
+     237.0,
+     209.0
+    ]
+   }
+  },
+  "taxon_06/ref_02.jpg": {
+   "taxon": "taxon_06",
+   "source": "Striatopodocarpites_001.jpg",
+   "source_taxon": "Striatopodocarpites",
+   "sha256": "edf9ba184490a55f95138b7c99fef4f55ce83473e62c4569582c4fe98bd91515",
+   "bytes": 128909,
+   "quality": {
+    "ok": true,
+    "dom": 0.302,
+    "domfrac": 0.94,
+    "ar": 1.32,
+    "lap": 1027.7,
+    "fgstd": 53.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     941,
+     717
+    ],
+    "bbox": [
+     0,
+     0,
+     941,
+     717
+    ],
+    "scale": 0.4679,
+    "bg": [
+     238.0,
+     244.0,
+     227.0
+    ]
+   }
+  },
+  "taxon_06/ref_03.jpg": {
+   "taxon": "taxon_06",
+   "source": "Striatopodocarpites_003.jpg",
+   "source_taxon": "Striatopodocarpites",
+   "sha256": "b45afb69529055c6a68b10b0a4c840f18c284edff9290cf2cec98cb682bdc6af",
+   "bytes": 136116,
+   "quality": {
+    "ok": true,
+    "dom": 0.359,
+    "domfrac": 0.92,
+    "ar": 1.09,
+    "lap": 885.0,
+    "fgstd": 55.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     755,
+     687
+    ],
+    "bbox": [
+     0,
+     0,
+     755,
+     687
+    ],
+    "scale": 0.5832,
+    "bg": [
+     205.0,
+     187.0,
+     160.0
+    ]
+   }
+  },
+  "taxon_05/ref_01.jpg": {
+   "taxon": "taxon_05",
+   "source": "Striatoabieites_005.jpg",
+   "source_taxon": "Striatoabieites",
+   "sha256": "15be3a84d30481fbdf16cb9bc5deff173bb2d62da1d86aacaa3c4b23cf4abaf1",
+   "bytes": 100278,
+   "quality": {
+    "ok": true,
+    "dom": 0.292,
+    "domfrac": 0.99,
+    "ar": 1.34,
+    "lap": 273.4,
+    "fgstd": 33.1,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     1015,
+     769
+    ],
+    "bbox": [
+     32,
+     37,
+     983,
+     732
+    ],
+    "scale": 0.4479,
+    "bg": [
+     222.0,
+     210.0,
+     192.0
+    ]
+   }
+  },
+  "taxon_05/ref_02.jpg": {
+   "taxon": "taxon_05",
+   "source": "Striatoabieites_001.jpg",
+   "source_taxon": "Striatoabieites",
+   "sha256": "3ae35e93603df935b2d81d18fec65f00d5a361e24408e1f86497bb9055e15af3",
+   "bytes": 118808,
+   "quality": {
+    "ok": true,
+    "dom": 0.33,
+    "domfrac": 0.98,
+    "ar": 1.41,
+    "lap": 817.8,
+    "fgstd": 37.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1171,
+     815
+    ],
+    "bbox": [
+     0,
+     0,
+     1171,
+     815
+    ],
+    "scale": 0.376,
+    "bg": [
+     249.0,
+     234.0,
+     192.0
+    ]
+   }
+  },
+  "taxon_05/ref_03.jpg": {
+   "taxon": "taxon_05",
+   "source": "Striatoabieites_003.jpg",
+   "source_taxon": "Striatoabieites",
+   "sha256": "33055d6a425ae243476dea0eed648dc8ef1c2a91c5695bb80068df6fc9a649d8",
+   "bytes": 113849,
+   "quality": {
+    "ok": true,
+    "dom": 0.359,
+    "domfrac": 0.97,
+    "ar": 1.34,
+    "lap": 678.7,
+    "fgstd": 35.8,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     889,
+     657
+    ],
+    "bbox": [
+     12,
+     13,
+     877,
+     644
+    ],
+    "scale": 0.5021,
+    "bg": [
+     245.0,
+     240.0,
+     210.0
+    ]
+   }
+  },
+  "taxon_04/ref_01.jpg": {
+   "taxon": "taxon_04",
+   "source": "Vittatina_005.jpg",
+   "source_taxon": "Vittatina",
+   "sha256": "6f97e541c61b26cbdad31918ea9634698c2a0a820c5a7cb55dc0b29b26f14388",
+   "bytes": 115756,
+   "quality": {
+    "ok": true,
+    "dom": 0.22,
+    "domfrac": 0.96,
+    "ar": 1.17,
+    "lap": 375.3,
+    "fgstd": 29.1,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     433,
+     565
+    ],
+    "bbox": [
+     0,
+     19,
+     433,
+     526
+    ],
+    "scale": 0.8371,
+    "bg": [
+     217.0,
+     223.0,
+     206.0
+    ]
+   }
+  },
+  "taxon_04/ref_02.jpg": {
+   "taxon": "taxon_04",
+   "source": "Vittatina_029.jpg",
+   "source_taxon": "Vittatina",
+   "sha256": "af6c77e73ea4a6d409d16ae0496aa638947cadf925c6b40e6c4954f4842d1b02",
+   "bytes": 109043,
+   "quality": {
+    "ok": true,
+    "dom": 0.357,
+    "domfrac": 0.98,
+    "ar": 1.13,
+    "lap": 383.5,
+    "fgstd": 41.4,
+    "maxdim": 0.78
+   },
+   "meta": {
+    "src_wh": [
+     306,
+     316
+    ],
+    "bbox": [
+     19,
+     26,
+     239,
+     219
+    ],
+    "scale": 1.8423,
+    "bg": [
+     249.0,
+     231.0,
+     233.0
+    ]
+   }
+  },
+  "taxon_04/ref_03.jpg": {
+   "taxon": "taxon_04",
+   "source": "Vittatina_016.jpg",
+   "source_taxon": "Vittatina",
+   "sha256": "e8576edee88063c7724929e5f7a99db99ca117d58e40f5510f4a4480b1b791e8",
+   "bytes": 99505,
+   "quality": {
+    "ok": true,
+    "dom": 0.332,
+    "domfrac": 0.93,
+    "ar": 1.24,
+    "lap": 278.9,
+    "fgstd": 33.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     399,
+     529
+    ],
+    "bbox": [
+     0,
+     12,
+     399,
+     517
+    ],
+    "scale": 0.8517,
+    "bg": [
+     231.0,
+     217.0,
+     190.0
+    ]
+   }
+  },
+  "taxon_11/ref_01.jpg": {
+   "taxon": "taxon_11",
+   "source": "Pakhapites_006.jpg",
+   "source_taxon": "Pakhapites",
+   "sha256": "d4b51c3f0b59d6902da8b1dd8e22b3053a4b0505a5e9afc51e77c10d554e27d4",
+   "bytes": 92736,
+   "quality": {
+    "ok": true,
+    "dom": 0.318,
+    "domfrac": 0.98,
+    "ar": 1.55,
+    "lap": 205.3,
+    "fgstd": 34.2,
+    "maxdim": 0.98
+   },
+   "meta": {
+    "src_wh": [
+     460,
+     365
+    ],
+    "bbox": [
+     4,
+     5,
+     449,
+     338
+    ],
+    "scale": 0.9807,
+    "bg": [
+     234.0,
+     227.0,
+     201.0
+    ]
+   }
+  },
+  "taxon_11/ref_02.jpg": {
+   "taxon": "taxon_11",
+   "source": "Pakhapites_014.jpg",
+   "source_taxon": "Pakhapites",
+   "sha256": "5b4aba9e3f913109ca160b4d67250a700d8a3da87ff49b5779ef0840059f7c54",
+   "bytes": 85485,
+   "quality": {
+    "ok": true,
+    "dom": 0.284,
+    "domfrac": 1.0,
+    "ar": 1.51,
+    "lap": 210.6,
+    "fgstd": 28.1,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     523,
+     392
+    ],
+    "bbox": [
+     1,
+     16,
+     509,
+     353
+    ],
+    "scale": 0.8651,
+    "bg": [
+     222.0,
+     224.0,
+     203.0
+    ]
+   }
+  },
+  "taxon_11/ref_03.jpg": {
+   "taxon": "taxon_11",
+   "source": "Pakhapites_011.jpg",
+   "source_taxon": "Pakhapites",
+   "sha256": "005fa9158c1f5a0ad5fec32adab3bde31b2e74831947a301cecde985bb73e285",
+   "bytes": 98227,
+   "quality": {
+    "ok": true,
+    "dom": 0.283,
+    "domfrac": 1.0,
+    "ar": 1.33,
+    "lap": 375.0,
+    "fgstd": 36.2,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     502,
+     410
+    ],
+    "bbox": [
+     0,
+     0,
+     495,
+     359
+    ],
+    "scale": 0.8895,
+    "bg": [
+     235.0,
+     240.0,
+     213.0
+    ]
+   }
+  },
+  "taxon_03/ref_01.jpg": {
+   "taxon": "taxon_03",
+   "source": "Staurosaccites_006.jpg",
+   "source_taxon": "Staurosaccites",
+   "sha256": "ed5e5c9047654ea30b9442126bc154b28096faddfb14cc2860e96c80ac912a31",
+   "bytes": 135835,
+   "quality": {
+    "ok": true,
+    "dom": 0.278,
+    "domfrac": 0.96,
+    "ar": 1.16,
+    "lap": 552.9,
+    "fgstd": 35.8,
+    "maxdim": 0.92
+   },
+   "meta": {
+    "src_wh": [
+     605,
+     569
+    ],
+    "bbox": [
+     17,
+     43,
+     557,
+     489
+    ],
+    "scale": 0.7905,
+    "bg": [
+     213.0,
+     203.0,
+     176.0
+    ]
+   }
+  },
+  "taxon_03/ref_02.jpg": {
+   "taxon": "taxon_03",
+   "source": "Staurosaccites_020.jpg",
+   "source_taxon": "Staurosaccites",
+   "sha256": "01610f712407e39f9f809f9e89189977ce0dde7a2f32784a60304649e0834409",
+   "bytes": 99384,
+   "quality": {
+    "ok": true,
+    "dom": 0.291,
+    "domfrac": 1.0,
+    "ar": 1.26,
+    "lap": 271.0,
+    "fgstd": 33.7,
+    "maxdim": 0.95
+   },
+   "meta": {
+    "src_wh": [
+     646,
+     526
+    ],
+    "bbox": [
+     24,
+     20,
+     612,
+     485
+    ],
+    "scale": 0.7195,
+    "bg": [
+     247.0,
+     220.0,
+     183.0
+    ]
+   }
+  },
+  "taxon_03/ref_03.jpg": {
+   "taxon": "taxon_03",
+   "source": "Staurosaccites_007.jpg",
+   "source_taxon": "Staurosaccites",
+   "sha256": "3ba442ef4ecb8c2a0e0e838ed3fc9d4d51a3f4ae107a746326a177cb629907b0",
+   "bytes": 126629,
+   "quality": {
+    "ok": true,
+    "dom": 0.269,
+    "domfrac": 0.98,
+    "ar": 1.17,
+    "lap": 483.6,
+    "fgstd": 36.5,
+    "maxdim": 0.96
+   },
+   "meta": {
+    "src_wh": [
+     602,
+     535
+    ],
+    "bbox": [
+     3,
+     31,
+     576,
+     485
+    ],
+    "scale": 0.7644,
+    "bg": [
+     211.0,
+     203.0,
+     177.0
+    ]
+   }
+  },
+  "taxon_17/ref_01.jpg": {
+   "taxon": "taxon_17",
+   "source": "Ephedripites_Equisetosporites_015.jpg",
+   "source_taxon": "Ephedripites_Equisetosporites",
+   "sha256": "a5c7cfa70a4130d6e0ddc08109d18a8486fe081966dfeaa3159268732ab969c3",
+   "bytes": 104954,
+   "quality": {
+    "ok": true,
+    "dom": 0.286,
+    "domfrac": 1.0,
+    "ar": 1.67,
+    "lap": 656.5,
+    "fgstd": 32.5,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     832,
+     534
+    ],
+    "bbox": [
+     0,
+     13,
+     832,
+     521
+    ],
+    "scale": 0.5292,
+    "bg": [
+     229.0,
+     209.0,
+     184.0
+    ]
+   }
+  },
+  "taxon_17/ref_02.jpg": {
+   "taxon": "taxon_17",
+   "source": "Ephedripites_Equisetosporites_022.jpg",
+   "source_taxon": "Ephedripites_Equisetosporites",
+   "sha256": "7f8e4fc13cc266b13a7d2dc2e1c591b7cd6f6eb58045297f2828464e95a232e4",
+   "bytes": 93216,
+   "quality": {
+    "ok": true,
+    "dom": 0.307,
+    "domfrac": 1.0,
+    "ar": 1.47,
+    "lap": 288.4,
+    "fgstd": 33.8,
+    "maxdim": 0.98
+   },
+   "meta": {
+    "src_wh": [
+     669,
+     464
+    ],
+    "bbox": [
+     13,
+     0,
+     656,
+     439
+    ],
+    "scale": 0.6712,
+    "bg": [
+     247.0,
+     221.0,
+     190.0
+    ]
+   }
+  },
+  "taxon_17/ref_03.jpg": {
+   "taxon": "taxon_17",
+   "source": "Ephedripites_Equisetosporites_016.jpg",
+   "source_taxon": "Ephedripites_Equisetosporites",
+   "sha256": "d52e7e0120b7ac172b8ac4fbd7aa0d6088347694c318ce20d6d9b41a4f325dd0",
+   "bytes": 93665,
+   "quality": {
+    "ok": true,
+    "dom": 0.272,
+    "domfrac": 0.99,
+    "ar": 1.58,
+    "lap": 386.5,
+    "fgstd": 35.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     709,
+     455
+    ],
+    "bbox": [
+     0,
+     3,
+     709,
+     452
+    ],
+    "scale": 0.621,
+    "bg": [
+     243.0,
+     241.0,
+     215.0
+    ]
+   }
+  },
+  "taxon_10/ref_01.jpg": {
+   "taxon": "taxon_10",
+   "source": "Scheuringipollenites_001.jpg",
+   "source_taxon": "Scheuringipollenites",
+   "sha256": "21d7d0a89614a9e3d1c0ad715a4ce5747f29a59e4676257e177e165f203fa176",
+   "bytes": 134589,
+   "quality": {
+    "ok": true,
+    "dom": 0.385,
+    "domfrac": 0.99,
+    "ar": 1.18,
+    "lap": 643.3,
+    "fgstd": 41.7,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     803,
+     679
+    ],
+    "bbox": [
+     0,
+     6,
+     795,
+     669
+    ],
+    "scale": 0.5539,
+    "bg": [
+     248.0,
+     215.0,
+     176.0
+    ]
+   }
+  },
+  "taxon_10/ref_02.jpg": {
+   "taxon": "taxon_10",
+   "source": "Scheuringipollenites_005.jpg",
+   "source_taxon": "Scheuringipollenites",
+   "sha256": "3574c6872c60047aa107832153d3a4c0235d5a670a8c7739e020ea4a8f91aab6",
+   "bytes": 172231,
+   "quality": {
+    "ok": true,
+    "dom": 0.185,
+    "domfrac": 0.8,
+    "ar": 1.11,
+    "lap": 1518.4,
+    "fgstd": 26.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1137,
+     993
+    ],
+    "bbox": [
+     8,
+     0,
+     1121,
+     993
+    ],
+    "scale": 0.3928,
+    "bg": [
+     233.0,
+     230.0,
+     219.0
+    ]
+   }
+  },
+  "taxon_10/ref_03.jpg": {
+   "taxon": "taxon_10",
+   "source": "Scheuringipollenites_003.jpg",
+   "source_taxon": "Scheuringipollenites",
+   "sha256": "7fdf363a424cefd4c6f7929695f4d86bf74428dc6bb5acbcc18c54ee6cc2174c",
+   "bytes": 114503,
+   "quality": {
+    "ok": true,
+    "dom": 0.286,
+    "domfrac": 0.98,
+    "ar": 1.26,
+    "lap": 387.9,
+    "fgstd": 27.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     553,
+     464
+    ],
+    "bbox": [
+     0,
+     0,
+     553,
+     438
+    ],
+    "scale": 0.7962,
+    "bg": [
+     225.0,
+     234.0,
+     217.0
+    ]
+   }
+  },
+  "taxon_20/ref_01.jpg": {
+   "taxon": "taxon_20",
+   "source": "Vesicaspora_003.jpg",
+   "source_taxon": "Vesicaspora",
+   "sha256": "fe59284535b81ecad8aee33a8a5c367ee6fb656a89aba5f9ed4127252ac15b05",
+   "bytes": 102194,
+   "quality": {
+    "ok": true,
+    "dom": 0.275,
+    "domfrac": 1.0,
+    "ar": 1.39,
+    "lap": 413.9,
+    "fgstd": 31.7,
+    "maxdim": 0.96
+   },
+   "meta": {
+    "src_wh": [
+     549,
+     401
+    ],
+    "bbox": [
+     7,
+     0,
+     529,
+     372
+    ],
+    "scale": 0.8324,
+    "bg": [
+     195.0,
+     182.0,
+     165.0
+    ]
+   }
+  },
+  "taxon_20/ref_02.jpg": {
+   "taxon": "taxon_20",
+   "source": "Vesicaspora_005.jpg",
+   "source_taxon": "Vesicaspora",
+   "sha256": "ac69e008767ca6ac5c23b350505bcc95a87d8483e15cd42bdfe4462fe89f69e4",
+   "bytes": 85828,
+   "quality": {
+    "ok": true,
+    "dom": 0.131,
+    "domfrac": 0.9,
+    "ar": 1.81,
+    "lap": 429.1,
+    "fgstd": 23.7,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     493,
+     341
+    ],
+    "bbox": [
+     15,
+     0,
+     478,
+     289
+    ],
+    "scale": 0.9212,
+    "bg": [
+     236.0,
+     212.0,
+     190.0
+    ]
+   }
+  },
+  "taxon_20/ref_03.jpg": {
+   "taxon": "taxon_20",
+   "source": "Vesicaspora_001.jpg",
+   "source_taxon": "Vesicaspora",
+   "sha256": "bff70d54223b00518bfea33f0976391e57ccafbce8d3a79d7d3401f7e915ee5b",
+   "bytes": 101660,
+   "quality": {
+    "ok": true,
+    "dom": 0.272,
+    "domfrac": 1.0,
+    "ar": 1.6,
+    "lap": 652.9,
+    "fgstd": 38.8,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     767,
+     494
+    ],
+    "bbox": [
+     0,
+     0,
+     767,
+     494
+    ],
+    "scale": 0.5741,
+    "bg": [
+     227.0,
+     214.0,
+     188.0
+    ]
+   }
+  },
+  "taxon_02/ref_01.jpg": {
+   "taxon": "taxon_02",
+   "source": "Caheniasaccites_003.jpg",
+   "source_taxon": "Caheniasaccites",
+   "sha256": "7ca7e73ae235c0b6c7a2b48559d7e8a8cae93f859b874bfcf7bfd954d933c410",
+   "bytes": 98697,
+   "quality": {
+    "ok": true,
+    "dom": 0.24,
+    "domfrac": 0.98,
+    "ar": 1.77,
+    "lap": 567.1,
+    "fgstd": 32.8,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     588,
+     394
+    ],
+    "bbox": [
+     0,
+     0,
+     588,
+     357
+    ],
+    "scale": 0.7488,
+    "bg": [
+     246.0,
+     226.0,
+     197.0
+    ]
+   }
+  },
+  "taxon_02/ref_02.jpg": {
+   "taxon": "taxon_02",
+   "source": "Caheniasaccites_005.jpg",
+   "source_taxon": "Caheniasaccites",
+   "sha256": "f5fcef6aa04b3d679314c5087415388ba9ac35dc63d119eb2191cfd6bcb9c510",
+   "bytes": 125076,
+   "quality": {
+    "ok": true,
+    "dom": 0.285,
+    "domfrac": 1.0,
+    "ar": 1.54,
+    "lap": 857.5,
+    "fgstd": 37.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     884,
+     627
+    ],
+    "bbox": [
+     0,
+     0,
+     884,
+     609
+    ],
+    "scale": 0.4981,
+    "bg": [
+     241.0,
+     214.0,
+     183.0
+    ]
+   }
+  },
+  "taxon_02/ref_03.jpg": {
+   "taxon": "taxon_02",
+   "source": "Caheniasaccites_001.jpg",
+   "source_taxon": "Caheniasaccites",
+   "sha256": "0c94ac87b9c7a435a8b6bc0170ef1c7ebee7c428e4a26d0bda42cc3a056df7da",
+   "bytes": 126396,
+   "quality": {
+    "ok": true,
+    "dom": 0.265,
+    "domfrac": 0.91,
+    "ar": 1.42,
+    "lap": 747.7,
+    "fgstd": 46.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     737,
+     573
+    ],
+    "bbox": [
+     7,
+     0,
+     730,
+     573
+    ],
+    "scale": 0.6032,
+    "bg": [
+     216.0,
+     208.0,
+     184.0
+    ]
+   }
+  },
+  "taxon_08/ref_01.jpg": {
+   "taxon": "taxon_08",
+   "source": "Cannanoropollis_006.jpg",
+   "source_taxon": "Cannanoropollis",
+   "sha256": "bba461f79e9470281a9aa8ed2d8a40e5576f743fc91d5e0d8f6c4322737b45fc",
+   "bytes": 130683,
+   "quality": {
+    "ok": true,
+    "dom": 0.334,
+    "domfrac": 0.97,
+    "ar": 1.05,
+    "lap": 354.5,
+    "fgstd": 34.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     524,
+     492
+    ],
+    "bbox": [
+     0,
+     0,
+     524,
+     492
+    ],
+    "scale": 0.8403,
+    "bg": [
+     239.0,
+     219.0,
+     195.0
+    ]
+   }
+  },
+  "taxon_08/ref_02.jpg": {
+   "taxon": "taxon_08",
+   "source": "Cannanoropollis_003.jpg",
+   "source_taxon": "Cannanoropollis",
+   "sha256": "f580a40b3b41897aa63082c56c5fcfbb8494c3e63330e8618bb2255da95e2c1c",
+   "bytes": 154576,
+   "quality": {
+    "ok": true,
+    "dom": 0.382,
+    "domfrac": 0.99,
+    "ar": 1.03,
+    "lap": 706.5,
+    "fgstd": 45.7,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     837,
+     799
+    ],
+    "bbox": [
+     0,
+     10,
+     829,
+     789
+    ],
+    "scale": 0.5311,
+    "bg": [
+     247.0,
+     226.0,
+     193.0
+    ]
+   }
+  },
+  "taxon_08/ref_03.jpg": {
+   "taxon": "taxon_08",
+   "source": "Cannanoropollis_005.jpg",
+   "source_taxon": "Cannanoropollis",
+   "sha256": "6a652aa3b8293da6bcecf4284293f027f21a8ff00a7011ab76ed9eae913b7c6c",
+   "bytes": 147407,
+   "quality": {
+    "ok": true,
+    "dom": 0.329,
+    "domfrac": 0.99,
+    "ar": 1.09,
+    "lap": 722.4,
+    "fgstd": 32.1,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     795,
+     707
+    ],
+    "bbox": [
+     5,
+     5,
+     790,
+     699
+    ],
+    "scale": 0.5574,
+    "bg": [
+     247.0,
+     222.0,
+     190.0
+    ]
+   }
+  },
+  "taxon_13/ref_01.jpg": {
+   "taxon": "taxon_13",
+   "source": "Potonieisporites_008.jpg",
+   "source_taxon": "Potonieisporites",
+   "sha256": "a4c666370d90e75f16715f8a66463265e2a5d768629feef19be7cd660166a4ef",
+   "bytes": 177072,
+   "quality": {
+    "ok": true,
+    "dom": 0.351,
+    "domfrac": 0.99,
+    "ar": 1.18,
+    "lap": 2400.5,
+    "fgstd": 32.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1251,
+     1033
+    ],
+    "bbox": [
+     3,
+     0,
+     1248,
+     1033
+    ],
+    "scale": 0.3528,
+    "bg": [
+     244.0,
+     212.0,
+     184.0
+    ]
+   }
+  },
+  "taxon_13/ref_02.jpg": {
+   "taxon": "taxon_13",
+   "source": "Potonieisporites_006.jpg",
+   "source_taxon": "Potonieisporites",
+   "sha256": "fecb2442889eeaefc74c537554dfdbc106fac0d86cc640e4779e75ddecc794c4",
+   "bytes": 147158,
+   "quality": {
+    "ok": true,
+    "dom": 0.351,
+    "domfrac": 0.98,
+    "ar": 1.35,
+    "lap": 1728.8,
+    "fgstd": 43.5,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1391,
+     1036
+    ],
+    "bbox": [
+     0,
+     0,
+     1391,
+     1036
+    ],
+    "scale": 0.3165,
+    "bg": [
+     242.0,
+     220.0,
+     195.0
+    ]
+   }
+  },
+  "taxon_13/ref_03.jpg": {
+   "taxon": "taxon_13",
+   "source": "Potonieisporites_013.jpg",
+   "source_taxon": "Potonieisporites",
+   "sha256": "44bc6035cdbdb3dc6d0920e314d1991f3e6362b2390aa30d48c60eaa9734a9e8",
+   "bytes": 121549,
+   "quality": {
+    "ok": true,
+    "dom": 0.31,
+    "domfrac": 0.92,
+    "ar": 1.27,
+    "lap": 814.8,
+    "fgstd": 32.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1384,
+     1036
+    ],
+    "bbox": [
+     0,
+     0,
+     1384,
+     1036
+    ],
+    "scale": 0.3182,
+    "bg": [
+     253.0,
+     252.0,
+     247.0
+    ]
+   }
+  },
+  "taxon_12/ref_01.jpg": {
+   "taxon": "taxon_12",
+   "source": "Falcisporites_005.jpg",
+   "source_taxon": "Falcisporites",
+   "sha256": "14f0a0cb8ad8f23b8615d6d071bb427e6621f9d2adffb83f5e631f47e82dd4c6",
+   "bytes": 87381,
+   "quality": {
+    "ok": true,
+    "dom": 0.259,
+    "domfrac": 1.0,
+    "ar": 1.86,
+    "lap": 481.0,
+    "fgstd": 34.7,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     775,
+     453
+    ],
+    "bbox": [
+     0,
+     0,
+     768,
+     434
+    ],
+    "scale": 0.5733,
+    "bg": [
+     246.0,
+     243.0,
+     215.0
+    ]
+   }
+  },
+  "taxon_12/ref_02.jpg": {
+   "taxon": "taxon_12",
+   "source": "Falcisporites_008.jpg",
+   "source_taxon": "Falcisporites",
+   "sha256": "904359938d1199e7d18bf82473f13c4abf4b9e1c1cc59b460be91f74e64344dd",
+   "bytes": 123389,
+   "quality": {
+    "ok": true,
+    "dom": 0.24,
+    "domfrac": 0.98,
+    "ar": 1.37,
+    "lap": 810.4,
+    "fgstd": 38.1,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     606,
+     450
+    ],
+    "bbox": [
+     11,
+     1,
+     585,
+     436
+    ],
+    "scale": 0.7527,
+    "bg": [
+     230.0,
+     215.0,
+     185.0
+    ]
+   }
+  },
+  "taxon_12/ref_03.jpg": {
+   "taxon": "taxon_12",
+   "source": "Falcisporites_003.jpg",
+   "source_taxon": "Falcisporites",
+   "sha256": "64035be3d1a721df8ad3de6b7754537d7991a96ae3776b3ec09d12b53b37aa6c",
+   "bytes": 127466,
+   "quality": {
+    "ok": true,
+    "dom": 0.143,
+    "domfrac": 0.65,
+    "ar": 1.11,
+    "lap": 1485.8,
+    "fgstd": 42.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     687,
+     500
+    ],
+    "bbox": [
+     0,
+     0,
+     687,
+     500
+    ],
+    "scale": 0.6409,
+    "bg": [
+     234.0,
+     221.0,
+     188.0
+    ]
+   }
+  },
+  "taxon_09/ref_01.jpg": {
+   "taxon": "taxon_09",
+   "source": "Cf_Ibisporites_010.jpg",
+   "source_taxon": "Cf_Ibisporites",
+   "sha256": "c2afa33fa16da77eeb10894f21d0a54b18ee2c493617bf35f4799445c3982796",
+   "bytes": 144161,
+   "quality": {
+    "ok": true,
+    "dom": 0.425,
+    "domfrac": 0.99,
+    "ar": 1.05,
+    "lap": 499.1,
+    "fgstd": 29.9,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     667,
+     665
+    ],
+    "bbox": [
+     1,
+     10,
+     666,
+     633
+    ],
+    "scale": 0.6611,
+    "bg": [
+     250.0,
+     246.0,
+     217.0
+    ]
+   }
+  },
+  "taxon_09/ref_02.jpg": {
+   "taxon": "taxon_09",
+   "source": "Cf_Ibisporites_001.jpg",
+   "source_taxon": "Cf_Ibisporites",
+   "sha256": "04f298b8dcef307e9c68e6ba4e8e2b981e252abb836999148a14e8fbe516907d",
+   "bytes": 158202,
+   "quality": {
+    "ok": true,
+    "dom": 0.439,
+    "domfrac": 0.99,
+    "ar": 1.01,
+    "lap": 600.3,
+    "fgstd": 40.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     667,
+     679
+    ],
+    "bbox": [
+     0,
+     15,
+     667,
+     664
+    ],
+    "scale": 0.6601,
+    "bg": [
+     246.0,
+     203.0,
+     159.0
+    ]
+   }
+  },
+  "taxon_09/ref_03.jpg": {
+   "taxon": "taxon_09",
+   "source": "Cf_Ibisporites_009.jpg",
+   "source_taxon": "Cf_Ibisporites",
+   "sha256": "0e0431681604c5f11bd47955d694492ba90a04e5035e571bd85abd6c6c62a04e",
+   "bytes": 117954,
+   "quality": {
+    "ok": true,
+    "dom": 0.369,
+    "domfrac": 0.99,
+    "ar": 1.21,
+    "lap": 371.1,
+    "fgstd": 36.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     619,
+     633
+    ],
+    "bbox": [
+     3,
+     64,
+     616,
+     499
+    ],
+    "scale": 0.7148,
+    "bg": [
+     250.0,
+     243.0,
+     209.0
+    ]
+   }
+  },
+  "taxon_15/ref_01.jpg": {
+   "taxon": "taxon_15",
+   "source": "Corisaccites_006.jpg",
+   "source_taxon": "Corisaccites",
+   "sha256": "792e3dd89787cfbd4f691ffad329f17824599c2cf583f6dc34faa9527daf6032",
+   "bytes": 106526,
+   "quality": {
+    "ok": true,
+    "dom": 0.328,
+    "domfrac": 1.0,
+    "ar": 1.38,
+    "lap": 298.7,
+    "fgstd": 39.8,
+    "maxdim": 0.98
+   },
+   "meta": {
+    "src_wh": [
+     544,
+     434
+    ],
+    "bbox": [
+     2,
+     0,
+     534,
+     417
+    ],
+    "scale": 0.8246,
+    "bg": [
+     249.0,
+     225.0,
+     188.0
+    ]
+   }
+  },
+  "taxon_15/ref_02.jpg": {
+   "taxon": "taxon_15",
+   "source": "Corisaccites_001.jpg",
+   "source_taxon": "Corisaccites",
+   "sha256": "e8b0fa4613af21393ab791e4877f28b1f78bb97e99bf1ad92c9ca4e8bfb4f3b8",
+   "bytes": 118505,
+   "quality": {
+    "ok": true,
+    "dom": 0.389,
+    "domfrac": 1.0,
+    "ar": 1.16,
+    "lap": 286.0,
+    "fgstd": 36.0,
+    "maxdim": 0.95
+   },
+   "meta": {
+    "src_wh": [
+     552,
+     487
+    ],
+    "bbox": [
+     13,
+     10,
+     526,
+     443
+    ],
+    "scale": 0.8371,
+    "bg": [
+     223.0,
+     216.0,
+     202.0
+    ]
+   }
+  },
+  "taxon_15/ref_03.jpg": {
+   "taxon": "taxon_15",
+   "source": "Corisaccites_005.jpg",
+   "source_taxon": "Corisaccites",
+   "sha256": "00eff43649a49c5d8a9cdea07aeaaf2ad2170789faebeaa1f572b17ed90b4394",
+   "bytes": 139510,
+   "quality": {
+    "ok": true,
+    "dom": 0.34,
+    "domfrac": 0.96,
+    "ar": 1.19,
+    "lap": 579.8,
+    "fgstd": 33.5,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     725,
+     631
+    ],
+    "bbox": [
+     0,
+     3,
+     725,
+     628
+    ],
+    "scale": 0.6073,
+    "bg": [
+     203.0,
+     205.0,
+     189.0
+    ]
+   }
+  }
+ },
+ "queries": {
+  "query_01.jpg": {
+   "taxon": "taxon_18",
+   "source": "Lunatisporites_041.jpg",
+   "source_taxon": "Lunatisporites",
+   "sha256": "67f1cff3a646f3305b465dd565205970c06af16ca0b681285c0b28e45ec9608a",
+   "bytes": 97871,
+   "quality": {
+    "ok": true,
+    "dom": 0.176,
+    "domfrac": 0.94,
+    "ar": 1.91,
+    "lap": 761.8,
+    "fgstd": 27.0,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     853,
+     499
+    ],
+    "bbox": [
+     0,
+     6,
+     843,
+     463
+    ],
+    "scale": 0.5223,
+    "bg": [
+     245.0,
+     219.0,
+     192.0
+    ]
+   }
+  },
+  "query_02.jpg": {
+   "taxon": "taxon_08",
+   "source": "Cannanoropollis_001.jpg",
+   "source_taxon": "Cannanoropollis",
+   "sha256": "4fa39acd125fc32565ebbe3582c800f483344cef762132c90d4fc7300be1fda6",
+   "bytes": 142535,
+   "quality": {
+    "ok": true,
+    "dom": 0.376,
+    "domfrac": 0.98,
+    "ar": 1.14,
+    "lap": 871.1,
+    "fgstd": 37.4,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     929,
+     753
+    ],
+    "bbox": [
+     0,
+     0,
+     929,
+     753
+    ],
+    "scale": 0.474,
+    "bg": [
+     231.0,
+     190.0,
+     160.0
+    ]
+   }
+  },
+  "query_03.jpg": {
+   "taxon": "taxon_08",
+   "source": "Cannanoropollis_007.jpg",
+   "source_taxon": "Cannanoropollis",
+   "sha256": "a09c06244cdbc3af58e9783116ffdf4e83612fa8d2d940c83db1b39066df4e6b",
+   "bytes": 155071,
+   "quality": {
+    "ok": true,
+    "dom": 0.306,
+    "domfrac": 0.95,
+    "ar": 1.29,
+    "lap": 1283.9,
+    "fgstd": 42.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1360,
+     1011
+    ],
+    "bbox": [
+     0,
+     0,
+     1360,
+     1011
+    ],
+    "scale": 0.3238,
+    "bg": [
+     232.0,
+     201.0,
+     179.0
+    ]
+   }
+  },
+  "query_04.jpg": {
+   "taxon": "taxon_09",
+   "source": "Cf_Ibisporites_014.jpg",
+   "source_taxon": "Cf_Ibisporites",
+   "sha256": "d3f898dbcceb94243942e39e19d0d434d8d4d1f396b6c5d81104f3d54a96616b",
+   "bytes": 127832,
+   "quality": {
+    "ok": true,
+    "dom": 0.34,
+    "domfrac": 0.98,
+    "ar": 1.1,
+    "lap": 432.8,
+    "fgstd": 38.8,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     490,
+     505
+    ],
+    "bbox": [
+     0,
+     14,
+     490,
+     418
+    ],
+    "scale": 0.8986,
+    "bg": [
+     243.5,
+     225.0,
+     198.0
+    ]
+   }
+  },
+  "query_05.jpg": {
+   "taxon": "taxon_10",
+   "source": "Scheuringipollenites_002.jpg",
+   "source_taxon": "Scheuringipollenites",
+   "sha256": "7d52cb50b72dc47ca4f3447f3e3752cfa8cb590c502be6f7d2369c90a2023cbc",
+   "bytes": 124391,
+   "quality": {
+    "ok": true,
+    "dom": 0.354,
+    "domfrac": 1.0,
+    "ar": 1.19,
+    "lap": 501.7,
+    "fgstd": 39.9,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     819,
+     723
+    ],
+    "bbox": [
+     0,
+     7,
+     819,
+     703
+    ],
+    "scale": 0.5376,
+    "bg": [
+     248.0,
+     212.0,
+     174.0
+    ]
+   }
+  },
+  "query_06.jpg": {
+   "taxon": "taxon_19",
+   "source": "Alisporites_034.jpg",
+   "source_taxon": "Alisporites",
+   "sha256": "1a12a2e31652ca1049b6142fea5318b79b765f91d07aee3da8a3057d740bd222",
+   "bytes": 95372,
+   "quality": {
+    "ok": true,
+    "dom": 0.207,
+    "domfrac": 0.98,
+    "ar": 1.78,
+    "lap": 516.1,
+    "fgstd": 33.1,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     664,
+     447
+    ],
+    "bbox": [
+     0,
+     3,
+     664,
+     397
+    ],
+    "scale": 0.6631,
+    "bg": [
+     241.0,
+     220.0,
+     189.0
+    ]
+   }
+  },
+  "query_07.jpg": {
+   "taxon": "taxon_03",
+   "source": "Staurosaccites_005.jpg",
+   "source_taxon": "Staurosaccites",
+   "sha256": "23309b5b36eaa4cf3c218ec005f3a91ee532be226113a363c04992af613fbe5b",
+   "bytes": 125457,
+   "quality": {
+    "ok": true,
+    "dom": 0.416,
+    "domfrac": 1.0,
+    "ar": 1.1,
+    "lap": 326.1,
+    "fgstd": 31.8,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     533,
+     603
+    ],
+    "bbox": [
+     0,
+     16,
+     518,
+     560
+    ],
+    "scale": 0.7863,
+    "bg": [
+     250.0,
+     236.0,
+     193.0
+    ]
+   }
+  },
+  "query_08.jpg": {
+   "taxon": "taxon_15",
+   "source": "Corisaccites_004.jpg",
+   "source_taxon": "Corisaccites",
+   "sha256": "845bf06f33648b249a9cda7fa58858b4bd6632fcdce6e65f9c91be8a48617c7a",
+   "bytes": 116410,
+   "quality": {
+    "ok": true,
+    "dom": 0.372,
+    "domfrac": 0.99,
+    "ar": 1.29,
+    "lap": 371.4,
+    "fgstd": 39.8,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     581,
+     497
+    ],
+    "bbox": [
+     5,
+     0,
+     576,
+     474
+    ],
+    "scale": 0.7644,
+    "bg": [
+     243.0,
+     236.0,
+     210.0
+    ]
+   }
+  },
+  "query_09.jpg": {
+   "taxon": "taxon_06",
+   "source": "Striatopodocarpites_029.jpg",
+   "source_taxon": "Striatopodocarpites",
+   "sha256": "be87efc0e13d525f4465a99b55a0e404a279a32e948bf10893acbaf14e6b0433",
+   "bytes": 114696,
+   "quality": {
+    "ok": true,
+    "dom": 0.288,
+    "domfrac": 0.98,
+    "ar": 1.27,
+    "lap": 394.4,
+    "fgstd": 33.7,
+    "maxdim": 0.95
+   },
+   "meta": {
+    "src_wh": [
+     626,
+     495
+    ],
+    "bbox": [
+     24,
+     9,
+     594,
+     458
+    ],
+    "scale": 0.7413,
+    "bg": [
+     227.0,
+     235.0,
+     225.0
+    ]
+   }
+  },
+  "query_10.jpg": {
+   "taxon": "taxon_05",
+   "source": "Striatoabieites_004.jpg",
+   "source_taxon": "Striatoabieites",
+   "sha256": "6df57840289da757fd14b363405af7ec348faf97d62f049b4ac27b8d9046e587",
+   "bytes": 87747,
+   "quality": {
+    "ok": true,
+    "dom": 0.305,
+    "domfrac": 1.0,
+    "ar": 1.54,
+    "lap": 335.2,
+    "fgstd": 33.4,
+    "maxdim": 0.98
+   },
+   "meta": {
+    "src_wh": [
+     771,
+     535
+    ],
+    "bbox": [
+     8,
+     11,
+     752,
+     505
+    ],
+    "scale": 0.5855,
+    "bg": [
+     244.0,
+     221.0,
+     181.0
+    ]
+   }
+  },
+  "query_11.jpg": {
+   "taxon": "taxon_13",
+   "source": "Potonieisporites_010.jpg",
+   "source_taxon": "Potonieisporites",
+   "sha256": "01a52c75af3a1f72b82168b6af902585f463b07ed4082e0a1523e3bec57603c3",
+   "bytes": 163115,
+   "quality": {
+    "ok": true,
+    "dom": 0.259,
+    "domfrac": 0.87,
+    "ar": 1.32,
+    "lap": 1394.6,
+    "fgstd": 37.1,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1358,
+     1027
+    ],
+    "bbox": [
+     0,
+     0,
+     1358,
+     1027
+    ],
+    "scale": 0.3242,
+    "bg": [
+     190.0,
+     190.0,
+     183.0
+    ]
+   }
+  },
+  "query_12.jpg": {
+   "taxon": "taxon_03",
+   "source": "Staurosaccites_024.jpg",
+   "source_taxon": "Staurosaccites",
+   "sha256": "c8a962f967cfdba20aa57b7838e70de3a31d11c29b646ce40900eab6a2333e04",
+   "bytes": 137287,
+   "quality": {
+    "ok": true,
+    "dom": 0.389,
+    "domfrac": 0.95,
+    "ar": 1.11,
+    "lap": 517.4,
+    "fgstd": 42.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     799,
+     751
+    ],
+    "bbox": [
+     0,
+     0,
+     799,
+     751
+    ],
+    "scale": 0.5511,
+    "bg": [
+     233.0,
+     212.0,
+     185.0
+    ]
+   }
+  },
+  "query_13.jpg": {
+   "taxon": "taxon_02",
+   "source": "Caheniasaccites_004.jpg",
+   "source_taxon": "Caheniasaccites",
+   "sha256": "1db8b5a712be51096453888f7a5f4e2209e64925c36407379a0f470503511861",
+   "bytes": 106192,
+   "quality": {
+    "ok": true,
+    "dom": 0.26,
+    "domfrac": 0.96,
+    "ar": 1.79,
+    "lap": 921.5,
+    "fgstd": 33.0,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1137,
+     649
+    ],
+    "bbox": [
+     0,
+     0,
+     1133,
+     649
+    ],
+    "scale": 0.3886,
+    "bg": [
+     248.0,
+     242.0,
+     217.0
+    ]
+   }
+  },
+  "query_14.jpg": {
+   "taxon": "taxon_15",
+   "source": "Corisaccites_002.jpg",
+   "source_taxon": "Corisaccites",
+   "sha256": "22113b97319ff2be57442510899a675117ab6bc4ff752f4df9537203ed00f1ac",
+   "bytes": 170660,
+   "quality": {
+    "ok": true,
+    "dom": 0.382,
+    "domfrac": 0.97,
+    "ar": 1.03,
+    "lap": 728.7,
+    "fgstd": 39.8,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     609,
+     581
+    ],
+    "bbox": [
+     23,
+     0,
+     586,
+     581
+    ],
+    "scale": 0.7514,
+    "bg": [
+     186.0,
+     177.0,
+     151.0
+    ]
+   }
+  },
+  "query_15.jpg": {
+   "taxon": "taxon_02",
+   "source": "Caheniasaccites_002.jpg",
+   "source_taxon": "Caheniasaccites",
+   "sha256": "11df8780ef407722f627f29aab0d699a5b0cf2d0fd80d3e59810db1b64f4d5ae",
+   "bytes": 120799,
+   "quality": {
+    "ok": true,
+    "dom": 0.308,
+    "domfrac": 0.96,
+    "ar": 1.51,
+    "lap": 669.5,
+    "fgstd": 41.4,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     919,
+     591
+    ],
+    "bbox": [
+     0,
+     0,
+     919,
+     591
+    ],
+    "scale": 0.4791,
+    "bg": [
+     236.0,
+     213.0,
+     180.0
+    ]
+   }
+  },
+  "query_16.jpg": {
+   "taxon": "taxon_01",
+   "source": "Platysaccus_038.jpg",
+   "source_taxon": "Platysaccus",
+   "sha256": "e470f4ee2b5225c10166229dee377cdba718f00a6b579b625e46cda8968658c7",
+   "bytes": 133472,
+   "quality": {
+    "ok": true,
+    "dom": 0.371,
+    "domfrac": 0.94,
+    "ar": 1.1,
+    "lap": 462.3,
+    "fgstd": 37.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     809,
+     735
+    ],
+    "bbox": [
+     0,
+     0,
+     809,
+     735
+    ],
+    "scale": 0.5443,
+    "bg": [
+     244.0,
+     222.0,
+     193.0
+    ]
+   }
+  },
+  "query_17.jpg": {
+   "taxon": "taxon_01",
+   "source": "Platysaccus_011.jpg",
+   "source_taxon": "Platysaccus",
+   "sha256": "e1ca8f893aff19d03123bf0b0e1b914b85448a528815fe637ead66627985b3c8",
+   "bytes": 117307,
+   "quality": {
+    "ok": true,
+    "dom": 0.313,
+    "domfrac": 0.99,
+    "ar": 1.27,
+    "lap": 630.6,
+    "fgstd": 36.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     997,
+     775
+    ],
+    "bbox": [
+     0,
+     23,
+     997,
+     752
+    ],
+    "scale": 0.4416,
+    "bg": [
+     231.0,
+     226.0,
+     201.0
+    ]
+   }
+  },
+  "query_18.jpg": {
+   "taxon": "taxon_07",
+   "source": "Lueckisporites_052.jpg",
+   "source_taxon": "Lueckisporites",
+   "sha256": "bdaa2bf9b30666290a9319a898ffc0cdf8f50e16e5e1cb14d2eebfa0a942408a",
+   "bytes": 95825,
+   "quality": {
+    "ok": true,
+    "dom": 0.294,
+    "domfrac": 0.99,
+    "ar": 1.6,
+    "lap": 386.7,
+    "fgstd": 37.1,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     623,
+     455
+    ],
+    "bbox": [
+     0,
+     6,
+     623,
+     397
+    ],
+    "scale": 0.7068,
+    "bg": [
+     227.0,
+     215.0,
+     187.0
+    ]
+   }
+  },
+  "query_19.jpg": {
+   "taxon": "taxon_04",
+   "source": "Vittatina_028.jpg",
+   "source_taxon": "Vittatina",
+   "sha256": "1e8d7ec8de5ca25fb0884302afac5e528c3382171c52e61705da650fafe3b3c5",
+   "bytes": 108092,
+   "quality": {
+    "ok": true,
+    "dom": 0.362,
+    "domfrac": 0.97,
+    "ar": 1.28,
+    "lap": 325.6,
+    "fgstd": 32.3,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     664,
+     503
+    ],
+    "bbox": [
+     16,
+     0,
+     648,
+     503
+    ],
+    "scale": 0.6795,
+    "bg": [
+     245.0,
+     230.0,
+     217.0
+    ]
+   }
+  },
+  "query_20.jpg": {
+   "taxon": "taxon_06",
+   "source": "Striatopodocarpites_016.jpg",
+   "source_taxon": "Striatopodocarpites",
+   "sha256": "9668824bc829e653d7df3e51bd3f7df9d9f451357ed3e329f011acb34abf5207",
+   "bytes": 119473,
+   "quality": {
+    "ok": true,
+    "dom": 0.368,
+    "domfrac": 1.0,
+    "ar": 1.17,
+    "lap": 364.2,
+    "fgstd": 37.2,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     945,
+     791
+    ],
+    "bbox": [
+     0,
+     0,
+     945,
+     791
+    ],
+    "scale": 0.4659,
+    "bg": [
+     226.0,
+     216.0,
+     191.0
+    ]
+   }
+  },
+  "query_21.jpg": {
+   "taxon": "taxon_20",
+   "source": "Vesicaspora_006.jpg",
+   "source_taxon": "Vesicaspora",
+   "sha256": "30b345145fc94769956a0fcc7d3a5b043db340733e2f9cceb9397ab80153d4bb",
+   "bytes": 122520,
+   "quality": {
+    "ok": true,
+    "dom": 0.284,
+    "domfrac": 0.97,
+    "ar": 1.19,
+    "lap": 525.1,
+    "fgstd": 29.8,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     550,
+     449
+    ],
+    "bbox": [
+     18,
+     0,
+     532,
+     435
+    ],
+    "scale": 0.8277,
+    "bg": [
+     241.0,
+     222.0,
+     198.0
+    ]
+   }
+  },
+  "query_22.jpg": {
+   "taxon": "taxon_16",
+   "source": "Limitisporites_112.jpg",
+   "source_taxon": "Limitisporites",
+   "sha256": "820179b7e1cb0186742b7f5ef4bfd0c60c25ecdc4af860544deb0c13a58fbd48",
+   "bytes": 89731,
+   "quality": {
+    "ok": true,
+    "dom": 0.256,
+    "domfrac": 1.0,
+    "ar": 1.8,
+    "lap": 411.6,
+    "fgstd": 35.8,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     603,
+     414
+    ],
+    "bbox": [
+     0,
+     0,
+     603,
+     359
+    ],
+    "scale": 0.7302,
+    "bg": [
+     222.0,
+     214.0,
+     186.0
+    ]
+   }
+  },
+  "query_23.jpg": {
+   "taxon": "taxon_07",
+   "source": "Lueckisporites_090.jpg",
+   "source_taxon": "Lueckisporites",
+   "sha256": "3f24bd60707dcae1a816ce17615e32adf66ba73c33779697ddae60f190df1f83",
+   "bytes": 125199,
+   "quality": {
+    "ok": true,
+    "dom": 0.316,
+    "domfrac": 0.99,
+    "ar": 1.45,
+    "lap": 994.7,
+    "fgstd": 42.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     837,
+     583
+    ],
+    "bbox": [
+     0,
+     0,
+     837,
+     583
+    ],
+    "scale": 0.5261,
+    "bg": [
+     232.0,
+     206.0,
+     177.0
+    ]
+   }
+  },
+  "query_24.jpg": {
+   "taxon": "taxon_20",
+   "source": "Vesicaspora_004.jpg",
+   "source_taxon": "Vesicaspora",
+   "sha256": "72a9b5fc983cc4a7d03467071255bd8bf3c70f406b4731f58972ebb5c1f5eee8",
+   "bytes": 97099,
+   "quality": {
+    "ok": true,
+    "dom": 0.231,
+    "domfrac": 0.98,
+    "ar": 1.51,
+    "lap": 426.3,
+    "fgstd": 32.5,
+    "maxdim": 0.96
+   },
+   "meta": {
+    "src_wh": [
+     584,
+     417
+    ],
+    "bbox": [
+     13,
+     15,
+     559,
+     378
+    ],
+    "scale": 0.7877,
+    "bg": [
+     244.0,
+     234.0,
+     209.0
+    ]
+   }
+  },
+  "query_25.jpg": {
+   "taxon": "taxon_09",
+   "source": "Cf_Ibisporites_002.jpg",
+   "source_taxon": "Cf_Ibisporites",
+   "sha256": "c41e79a7acacd2153f50f98c94e5d6161e01cc5e156cb4e28c5666d94e626697",
+   "bytes": 120215,
+   "quality": {
+    "ok": true,
+    "dom": 0.39,
+    "domfrac": 1.0,
+    "ar": 1.36,
+    "lap": 462.4,
+    "fgstd": 30.1,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     731,
+     565
+    ],
+    "bbox": [
+     0,
+     0,
+     731,
+     565
+    ],
+    "scale": 0.6024,
+    "bg": [
+     219.0,
+     208.0,
+     178.0
+    ]
+   }
+  },
+  "query_26.jpg": {
+   "taxon": "taxon_04",
+   "source": "Vittatina_021.jpg",
+   "source_taxon": "Vittatina",
+   "sha256": "0b19b6d848f686f43995ddc90be61aac8342349fe00679ac84f31baa473bb672",
+   "bytes": 106453,
+   "quality": {
+    "ok": true,
+    "dom": 0.368,
+    "domfrac": 1.0,
+    "ar": 1.27,
+    "lap": 269.9,
+    "fgstd": 30.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     457,
+     602
+    ],
+    "bbox": [
+     0,
+     16,
+     457,
+     552
+    ],
+    "scale": 0.7977,
+    "bg": [
+     243.0,
+     225.0,
+     205.0
+    ]
+   }
+  },
+  "query_27.jpg": {
+   "taxon": "taxon_10",
+   "source": "Scheuringipollenites_004.jpg",
+   "source_taxon": "Scheuringipollenites",
+   "sha256": "d628159ed7de92e6f3a4fa12a083fe567f1c50061bbbf4df88ca83a212cd4cce",
+   "bytes": 115174,
+   "quality": {
+    "ok": true,
+    "dom": 0.299,
+    "domfrac": 0.99,
+    "ar": 1.24,
+    "lap": 360.8,
+    "fgstd": 31.0,
+    "maxdim": 0.98
+   },
+   "meta": {
+    "src_wh": [
+     556,
+     468
+    ],
+    "bbox": [
+     12,
+     0,
+     544,
+     443
+    ],
+    "scale": 0.8094,
+    "bg": [
+     224.0,
+     234.0,
+     217.0
+    ]
+   }
+  },
+  "query_28.jpg": {
+   "taxon": "taxon_13",
+   "source": "Potonieisporites_014.jpg",
+   "source_taxon": "Potonieisporites",
+   "sha256": "92513a901c8b194c3df23f97b4004335c3f0e20b6be24b56939b7689276e9fe5",
+   "bytes": 131307,
+   "quality": {
+    "ok": true,
+    "dom": 0.339,
+    "domfrac": 0.98,
+    "ar": 1.34,
+    "lap": 903.9,
+    "fgstd": 28.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1384,
+     1036
+    ],
+    "bbox": [
+     0,
+     0,
+     1384,
+     1036
+    ],
+    "scale": 0.3182,
+    "bg": [
+     251.0,
+     251.0,
+     245.0
+    ]
+   }
+  },
+  "query_29.jpg": {
+   "taxon": "taxon_19",
+   "source": "Alisporites_002.jpg",
+   "source_taxon": "Alisporites",
+   "sha256": "9258f3a86d013f0b1976608fe0d97425277883b594f0933585cad61cbcd84742",
+   "bytes": 159658,
+   "quality": {
+    "ok": true,
+    "dom": 0.222,
+    "domfrac": 0.93,
+    "ar": 1.22,
+    "lap": 2193.2,
+    "fgstd": 36.5,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     687,
+     520
+    ],
+    "bbox": [
+     7,
+     0,
+     680,
+     520
+    ],
+    "scale": 0.6475,
+    "bg": [
+     225.0,
+     205.0,
+     181.0
+    ]
+   }
+  },
+  "query_30.jpg": {
+   "taxon": "taxon_14",
+   "source": "Protohaploxypinus_047.jpg",
+   "source_taxon": "Protohaploxypinus",
+   "sha256": "cac3781fc55bb6012889aade428e0a51d662a199a280a5a18721b94575ea2133",
+   "bytes": 103786,
+   "quality": {
+    "ok": true,
+    "dom": 0.44,
+    "domfrac": 0.99,
+    "ar": 1.1,
+    "lap": 194.8,
+    "fgstd": 38.8,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     663,
+     621
+    ],
+    "bbox": [
+     8,
+     0,
+     640,
+     584
+    ],
+    "scale": 0.688,
+    "bg": [
+     253.0,
+     253.0,
+     221.0
+    ]
+   }
+  },
+  "query_31.jpg": {
+   "taxon": "taxon_09",
+   "source": "Cf_Ibisporites_016.jpg",
+   "source_taxon": "Cf_Ibisporites",
+   "sha256": "d3f19d743f99f81e32dd17afcee70fa3473f8752b67b152e82423ee0e7e5b824",
+   "bytes": 138682,
+   "quality": {
+    "ok": true,
+    "dom": 0.297,
+    "domfrac": 0.98,
+    "ar": 1.16,
+    "lap": 578.9,
+    "fgstd": 29.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     440,
+     440
+    ],
+    "bbox": [
+     1,
+     12,
+     439,
+     390
+    ],
+    "scale": 1.003,
+    "bg": [
+     229.0,
+     208.0,
+     185.0
+    ]
+   }
+  },
+  "query_32.jpg": {
+   "taxon": "taxon_11",
+   "source": "Pakhapites_015.jpg",
+   "source_taxon": "Pakhapites",
+   "sha256": "fada8fc36305e0064742792681b656e942a4d31e1d79f10cb373696c42deb2f3",
+   "bytes": 80929,
+   "quality": {
+    "ok": true,
+    "dom": 0.231,
+    "domfrac": 0.97,
+    "ar": 1.96,
+    "lap": 330.6,
+    "fgstd": 39.5,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     518,
+     307
+    ],
+    "bbox": [
+     2,
+     0,
+     516,
+     305
+    ],
+    "scale": 0.8533,
+    "bg": [
+     233.0,
+     229.0,
+     202.0
+    ]
+   }
+  },
+  "query_33.jpg": {
+   "taxon": "taxon_12",
+   "source": "Falcisporites_001.jpg",
+   "source_taxon": "Falcisporites",
+   "sha256": "be28390ce5ba9a9549e63ed86daa7b03763cdce681903fd26a1955092a0a22a9",
+   "bytes": 121222,
+   "quality": {
+    "ok": true,
+    "dom": 0.208,
+    "domfrac": 0.82,
+    "ar": 1.2,
+    "lap": 665.4,
+    "fgstd": 46.8,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     579,
+     473
+    ],
+    "bbox": [
+     0,
+     0,
+     579,
+     473
+    ],
+    "scale": 0.7605,
+    "bg": [
+     168.0,
+     188.0,
+     184.0
+    ]
+   }
+  },
+  "query_34.jpg": {
+   "taxon": "taxon_14",
+   "source": "Protohaploxypinus_079.jpg",
+   "source_taxon": "Protohaploxypinus",
+   "sha256": "1c2db634b8f6f986a0b3868cd868b1b009cc85af868dbf9d3fde2fab8feb37dc",
+   "bytes": 114176,
+   "quality": {
+    "ok": true,
+    "dom": 0.337,
+    "domfrac": 1.0,
+    "ar": 1.23,
+    "lap": 708.3,
+    "fgstd": 42.7,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1009,
+     763
+    ],
+    "bbox": [
+     11,
+     0,
+     989,
+     763
+    ],
+    "scale": 0.4452,
+    "bg": [
+     252.0,
+     251.0,
+     223.0
+    ]
+   }
+  },
+  "query_35.jpg": {
+   "taxon": "taxon_12",
+   "source": "Falcisporites_015.jpg",
+   "source_taxon": "Falcisporites",
+   "sha256": "7573c586e6226e69c49833725e4a0bdb2cff949c529e13aa272276c3848317fd",
+   "bytes": 102258,
+   "quality": {
+    "ok": true,
+    "dom": 0.209,
+    "domfrac": 0.97,
+    "ar": 1.87,
+    "lap": 544.6,
+    "fgstd": 28.0,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     667,
+     419
+    ],
+    "bbox": [
+     0,
+     1,
+     667,
+     418
+    ],
+    "scale": 0.6601,
+    "bg": [
+     245.0,
+     232.0,
+     206.0
+    ]
+   }
+  },
+  "query_36.jpg": {
+   "taxon": "taxon_17",
+   "source": "Ephedripites_Equisetosporites_005.jpg",
+   "source_taxon": "Ephedripites_Equisetosporites",
+   "sha256": "66523516c8b0d5c11bccb86be64ef2f1e7d401298842b95220352f9e4a53794a",
+   "bytes": 112832,
+   "quality": {
+    "ok": true,
+    "dom": 0.275,
+    "domfrac": 1.0,
+    "ar": 1.48,
+    "lap": 545.4,
+    "fgstd": 34.2,
+    "maxdim": 0.93
+   },
+   "meta": {
+    "src_wh": [
+     656,
+     489
+    ],
+    "bbox": [
+     22,
+     22,
+     609,
+     431
+    ],
+    "scale": 0.723,
+    "bg": [
+     235.0,
+     224.0,
+     196.0
+    ]
+   }
+  },
+  "query_37.jpg": {
+   "taxon": "taxon_17",
+   "source": "Ephedripites_Equisetosporites_008.jpg",
+   "source_taxon": "Ephedripites_Equisetosporites",
+   "sha256": "de7e87197795f43e0ff0727a826999dd6f7a5755e01e92d6f72af9b883b25eb5",
+   "bytes": 99376,
+   "quality": {
+    "ok": true,
+    "dom": 0.27,
+    "domfrac": 0.96,
+    "ar": 1.26,
+    "lap": 355.7,
+    "fgstd": 40.9,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     703,
+     503
+    ],
+    "bbox": [
+     0,
+     0,
+     703,
+     503
+    ],
+    "scale": 0.6263,
+    "bg": [
+     201.0,
+     201.0,
+     181.0
+    ]
+   }
+  },
+  "query_38.jpg": {
+   "taxon": "taxon_07",
+   "source": "Lueckisporites_061.jpg",
+   "source_taxon": "Lueckisporites",
+   "sha256": "55ddc86d51e50a76d8d4f8d2788b389eb28ed8b74d8649078446c9a8ab238879",
+   "bytes": 104661,
+   "quality": {
+    "ok": true,
+    "dom": 0.359,
+    "domfrac": 1.0,
+    "ar": 1.34,
+    "lap": 235.4,
+    "fgstd": 43.7,
+    "maxdim": 0.99
+   },
+   "meta": {
+    "src_wh": [
+     479,
+     439
+    ],
+    "bbox": [
+     1,
+     8,
+     472,
+     372
+    ],
+    "scale": 0.9329,
+    "bg": [
+     197.0,
+     195.0,
+     177.0
+    ]
+   }
+  },
+  "query_39.jpg": {
+   "taxon": "taxon_05",
+   "source": "Striatoabieites_006.jpg",
+   "source_taxon": "Striatoabieites",
+   "sha256": "5e37a9ed6796c4e86cc45fb1d72650ec3776d61ee0d8e283db54b52ac02dc517",
+   "bytes": 119453,
+   "quality": {
+    "ok": true,
+    "dom": 0.354,
+    "domfrac": 1.0,
+    "ar": 1.31,
+    "lap": 510.7,
+    "fgstd": 34.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     893,
+     747
+    ],
+    "bbox": [
+     0,
+     40,
+     893,
+     697
+    ],
+    "scale": 0.4931,
+    "bg": [
+     225.0,
+     213.0,
+     194.0
+    ]
+   }
+  },
+  "query_40.jpg": {
+   "taxon": "taxon_16",
+   "source": "Limitisporites_025.jpg",
+   "source_taxon": "Limitisporites",
+   "sha256": "6beda60ed3c982c2896c44381fbdede647f369b931ab229cccdbe44a1dbf43f7",
+   "bytes": 81682,
+   "quality": {
+    "ok": true,
+    "dom": 0.312,
+    "domfrac": 0.95,
+    "ar": 1.78,
+    "lap": 360.1,
+    "fgstd": 37.6,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     1387,
+     799
+    ],
+    "bbox": [
+     0,
+     0,
+     1387,
+     799
+    ],
+    "scale": 0.3175,
+    "bg": [
+     248.0,
+     244.0,
+     205.0
+    ]
+   }
+  },
+  "query_41.jpg": {
+   "taxon": "taxon_11",
+   "source": "Pakhapites_003.jpg",
+   "source_taxon": "Pakhapites",
+   "sha256": "d642db93b2621323c6dd50493f93286c16eaedb5d7860d3066c5ead8e372fe12",
+   "bytes": 98171,
+   "quality": {
+    "ok": true,
+    "dom": 0.274,
+    "domfrac": 0.97,
+    "ar": 1.35,
+    "lap": 474.5,
+    "fgstd": 31.8,
+    "maxdim": 0.97
+   },
+   "meta": {
+    "src_wh": [
+     529,
+     392
+    ],
+    "bbox": [
+     11,
+     0,
+     505,
+     379
+    ],
+    "scale": 0.8719,
+    "bg": [
+     251.0,
+     250.0,
+     220.0
+    ]
+   }
+  },
+  "query_42.jpg": {
+   "taxon": "taxon_18",
+   "source": "Lunatisporites_021.jpg",
+   "source_taxon": "Lunatisporites",
+   "sha256": "b79a00fa568b2e10aad51683ac9a02f9a482640694b39e2416e0314c50c66806",
+   "bytes": 121449,
+   "quality": {
+    "ok": true,
+    "dom": 0.357,
+    "domfrac": 1.0,
+    "ar": 1.5,
+    "lap": 825.6,
+    "fgstd": 33.4,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     969,
+     649
+    ],
+    "bbox": [
+     0,
+     0,
+     969,
+     649
+    ],
+    "scale": 0.4544,
+    "bg": [
+     224.0,
+     208.0,
+     179.0
+    ]
+   }
+  },
+  "query_43.jpg": {
+   "taxon": "taxon_08",
+   "source": "Cannanoropollis_002.jpg",
+   "source_taxon": "Cannanoropollis",
+   "sha256": "f7d6d384b6bd2a3905d376c21dcf6b05cbcb4ccc122ec542f1b59dbe4107f346",
+   "bytes": 149992,
+   "quality": {
+    "ok": true,
+    "dom": 0.43,
+    "domfrac": 0.99,
+    "ar": 1.02,
+    "lap": 640.4,
+    "fgstd": 39.0,
+    "maxdim": 1.0
+   },
+   "meta": {
+    "src_wh": [
+     891,
+     819
+    ],
+    "bbox": [
+     22,
+     0,
+     866,
+     819
+    ],
+    "scale": 0.5085,
+    "bg": [
+     247.0,
+     225.0,
+     192.0
+    ]
+   }
+  },
+  "query_44.jpg": {
+   "taxon": "taxon_16",
+   "source": "Limitisporites_177.jpg",
+   "source_taxon": "Limitisporites",
+   "sha256": "70e5e17cd27e5666db354a82e94ed3b7677ef43e860ad94610013895f7e33eff",
+   "bytes": 125033,
+   "quality": {
+    "ok": true,
+    "dom": 0.366,
+    "domfrac": 1.0,
+    "ar": 1.25,
+    "lap": 578.9,
+    "fgstd": 37.7,
+    "maxdim": 0.95
+   },
+   "meta": {
+    "src_wh": [
+     739,
+     619
+    ],
+    "bbox": [
+     19,
+     37,
+     705,
+     582
+    ],
+    "scale": 0.6246,
+    "bg": [
+     248.0,
+     223.0,
+     185.0
+    ]
+   }
+  }
+ },
+ "counts": {
+  "reference": 60,
+  "queries": 44,
+  "per_taxon_queries": {
+   "taxon_18": 2,
+   "taxon_08": 3,
+   "taxon_09": 3,
+   "taxon_10": 2,
+   "taxon_19": 2,
+   "taxon_03": 2,
+   "taxon_15": 2,
+   "taxon_06": 2,
+   "taxon_05": 2,
+   "taxon_13": 2,
+   "taxon_02": 2,
+   "taxon_01": 2,
+   "taxon_07": 3,
+   "taxon_04": 2,
+   "taxon_20": 2,
+   "taxon_16": 3,
+   "taxon_14": 2,
+   "taxon_11": 2,
+   "taxon_12": 2,
+   "taxon_17": 2
+  }
+ }
+}

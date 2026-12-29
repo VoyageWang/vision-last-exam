@@ -1,0 +1,36 @@
+{
+  "model": "openai/gpt-6.3-astra",
+  "reasoning_effort": "xhigh",
+  "harness": "harbor==0.31.0 --agent codex --env docker",
+  "airgapped": true,
+  "web_search": false,
+  "exceptions": 0,
+  "wall_time_sec": 2384,
+  "steps": 94,
+  "reward": 0,
+  "schema_valid": true,
+  "summary": {
+    "correct_queries": 28,
+    "total_queries": 44,
+    "per_item_accuracy": 0.6364,
+    "wrong_count": 16
+  },
+  "wrong_predictions": [
+    {"query": "query_01.jpg", "pred": "taxon_19 (Alisporites)", "gt": "taxon_18 (Lunatisporites)"},
+    {"query": "query_03.jpg", "pred": "taxon_13 (Potonieisporites)", "gt": "taxon_08 (Cannanoropollis)"},
+    {"query": "query_09.jpg", "pred": "taxon_18 (Lunatisporites)", "gt": "taxon_06 (Striatopodocarpites)"},
+    {"query": "query_11.jpg", "pred": "taxon_06 (Striatopodocarpites)", "gt": "taxon_13 (Potonieisporites)"},
+    {"query": "query_12.jpg", "pred": "taxon_15 (Corisaccites)", "gt": "taxon_03 (Staurosaccites)"},
+    {"query": "query_14.jpg", "pred": "taxon_08 (Cannanoropollis)", "gt": "taxon_15 (Corisaccites)"},
+    {"query": "query_16.jpg", "pred": "taxon_16 (Limitisporites)", "gt": "taxon_01 (Platysaccus)"},
+    {"query": "query_17.jpg", "pred": "taxon_06 (Striatopodocarpites)", "gt": "taxon_01 (Platysaccus)"},
+    {"query": "query_20.jpg", "pred": "taxon_16 (Limitisporites)", "gt": "taxon_06 (Striatopodocarpites)"},
+    {"query": "query_21.jpg", "pred": "taxon_10 (Scheuringipollenites)", "gt": "taxon_20 (Vesicaspora)"},
+    {"query": "query_22.jpg", "pred": "taxon_01 (Platysaccus)", "gt": "taxon_16 (Limitisporites)"},
+    {"query": "query_23.jpg", "pred": "taxon_01 (Platysaccus)", "gt": "taxon_07 (Lueckisporites)"},
+    {"query": "query_29.jpg", "pred": "taxon_12 (Falcisporites)", "gt": "taxon_19 (Alisporites)"},
+    {"query": "query_35.jpg", "pred": "taxon_20 (Vesicaspora)", "gt": "taxon_12 (Falcisporites)"},
+    {"query": "query_38.jpg", "pred": "taxon_03 (Staurosaccites)", "gt": "taxon_07 (Lueckisporites)"},
+    {"query": "query_40.jpg", "pred": "taxon_07 (Lueckisporites)", "gt": "taxon_16 (Limitisporites)"}
+  ]
+}

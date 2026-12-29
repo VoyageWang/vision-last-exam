@@ -1,0 +1,38 @@
+schema_version = "1.4"
+artifacts = [{ source = "/workspace/answer.json", destination = "answer.json" }]
+
+[task]
+name = "vle/bio-palyno-taxonomy-001"
+version = "2.0.0"
+description = "Assign forty-four anonymous Permian palynomorph micrographs to twenty closely related bisaccate and taeniate genera using a three-example reference atlas, relying on exine sculpture, saccus shape and rib patterns."
+keywords = ["vle", "D03", "palynology", "microscopy", "micro-perception", "fine-grained classification", "multi-image"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D03 Life Sciences & Agri-Food"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "Zenodo"
+source_id = "zenodo.24122841 (PalynoIrati)"
+source_license = "CC-BY-4.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 104
+image_resolution = "512x512"
+reward_rule = "Binary: all 44 anonymous query images must receive the exact expert taxon label; any wrong label, missing/extra key or malformed submission scores 0."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 900
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

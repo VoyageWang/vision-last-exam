@@ -1,0 +1,88 @@
+{
+  "asset_files": 104,
+  "asset_bytes": 12213848,
+  "asset_limit_bytes": 29360128,
+  "asset_bytes_under_limit": true,
+  "asset_mib": 11.65,
+  "all_shapes": [
+    "(512, 512, 3)"
+  ],
+  "non_jpg_files": [],
+  "forbidden_filename_hits": [],
+  "duplicate_image_hashes": [],
+  "bad_jpeg_markers": [],
+  "image_metadata_sample": {
+    "queries/query_01.jpg": {
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "min": 29,
+      "max": 255,
+      "bytes": 97871,
+      "markers": [
+        "SOI",
+        "APP0",
+        "DQT",
+        "DQT",
+        "SOF0",
+        "DHT",
+        "DHT",
+        "DHT",
+        "DHT",
+        "SOS"
+      ]
+    },
+    "queries/query_02.jpg": {
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "min": 6,
+      "max": 255,
+      "bytes": 142535,
+      "markers": [
+        "SOI",
+        "APP0",
+        "DQT",
+        "DQT",
+        "SOF0",
+        "DHT",
+        "DHT",
+        "DHT",
+        "DHT",
+        "SOS"
+      ]
+    },
+    "queries/query_03.jpg": {
+      "shape": [
+        512,
+        512,
+        3
+      ],
+      "min": 4,
+      "max": 255,
+      "bytes": 155071,
+      "markers": [
+        "SOI",
+        "APP0",
+        "DQT",
+        "DQT",
+        "SOF0",
+        "DHT",
+        "DHT",
+        "DHT",
+        "DHT",
+        "SOS"
+      ]
+    }
+  },
+  "query_count": 44,
+  "reference_count": 60,
+  "gt_labels_complete": true,
+  "yunet_confidence": 0.5,
+  "yunet_views": 208,
+  "yunet_face_hits": []
+}

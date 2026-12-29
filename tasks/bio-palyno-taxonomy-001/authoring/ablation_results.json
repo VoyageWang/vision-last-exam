@@ -1,0 +1,60 @@
+{
+ "baselines": {
+  "random_uniform": {
+   "correct": 3,
+   "total": 44,
+   "reward": 0
+  },
+  "majority_class": {
+   "correct": 3,
+   "total": 44,
+   "reward": 0
+  },
+  "filesize_dims_ar_knn": {
+   "correct": 4,
+   "total": 44,
+   "reward": 0
+  },
+  "global_color_hist_knn": {
+   "correct": 6,
+   "total": 44,
+   "reward": 0
+  },
+  "global_stats_knn": {
+   "correct": 4,
+   "total": 44,
+   "reward": 0
+  },
+  "otsu_blob_knn": {
+   "correct": 2,
+   "total": 44,
+   "reward": 0
+  },
+  "hog_knn": {
+   "correct": 10,
+   "total": 44,
+   "reward": 0
+  },
+  "lbp_knn": {
+   "correct": 3,
+   "total": 44,
+   "reward": 0
+  },
+  "sift_match_knn": {
+   "correct": 2,
+   "total": 44,
+   "reward": 0
+  },
+  "orb_match_knn": {
+   "correct": 4,
+   "total": 44,
+   "reward": 0
+  },
+  "match_template_knn": {
+   "correct": 1,
+   "total": 44,
+   "reward": 0
+  }
+ },
+ "verifier_regression_cases": 70
+}
