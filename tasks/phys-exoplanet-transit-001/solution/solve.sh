@@ -369,13 +369,7 @@ def transit(t, air, flux, common, cap=1):
         fits.append(fit_transit(t, air, ratio))
     j = int(np.argmax([score for score, _ in fits]))
     _, values = fits[j]
-    inside = (t >= values['t_ingress_sec']) & (t <= values['t_egress_sec'])
-    gap = np.diff(t[inside]).max() - 30
-    standard = list(common).index(35)  # S36
-    contrast = -2.5 * np.log10(flux[~inside, j] / flux[~inside, standard])
-    extinction = np.polyfit(air[~inside], contrast, 1)[0]
-    return dict(transit_star_id=f'S{common[j]+1:02d}', **values, longest_dead_sec=gap,
-                differential_extinction_mag_per_airmass=extinction)
+    return dict(transit_star_id=f'S{common[j]+1:02d}', **values)
 
 
 def deblend(stacks, ids, lengths, catalog, radius=10, n=9):
@@ -410,11 +404,7 @@ def infer(folder):
     stacks = [aligned(images[s]) for s in segments]
     mags, _ = deblend(stacks, ids, list(map(len, segments)), catalog)
     flux, common = common_flux(images, segments, ids, [9])
-    return dict(repointing_start_frames=[rows[s[0]]['frame'] for s in segments[1:]],
-                plate_astrometry=plates,
-                window_assignments={f'segment_{i}': [f'S{k+1:02d}' for k in labels]
-                                    for i, labels in enumerate(ids, 1)},
-                deblended_mag_diff=mags, transit=transit(t, air, flux[0], common))
+    return dict(deblended_mag_diff=mags, transit=transit(t, air, flux[0], common))
 
 
 if __name__ == '__main__':

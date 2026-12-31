@@ -1,3 +1,51 @@
+# Offline §2.2 Frontier Evaluation Log — Streamlined v0.4.0 (`gpt-6.3-astra`, `xhigh`)
+
+- **Task ID:** `phys-exoplanet-transit-001` (`v0.4.0`, streamlined 2-block / 9-value §2.3 schema)
+- **Harness:** `harbor==0.31.0` (`--agent codex --env docker --model openai/gpt-6.3-astra --effort xhigh --ak disable_web_search=true`, strictly offline, `0` outbound network calls, `0` exceptions)
+- **Result:** **`reward = 0`** (`8 / 9` core physical measurements passed)
+- **Compute:** `71` ATIF steps · `17m 32s` wall time · `5,337,773` input tokens (`5,201,529` cached) / `27,180` output tokens
+
+## Per-Field Breakdown (v0.4.0)
+
+| Field | Predicted | Reference | Residual | Tolerance | Pass |
+| --- | ---: | ---: | ---: | ---: | :---: |
+| `deblended_mag_diff.S33_minus_S07` | `4.775000` | `4.778544` | `-0.003544 mag` | `±0.012 mag` | ✅ |
+| `deblended_mag_diff.S17_minus_S07` | `5.345000` | `5.354339` | `-0.009339 mag` | `±0.012 mag` | ✅ |
+| `deblended_mag_diff.S29_minus_S07` | `5.641000` | `5.625236` | **`+0.015764 mag`** | `±0.012 mag` | ❌ |
+| `deblended_mag_diff.S05_minus_S07` | `5.897000` | `5.890192` | `+0.006808 mag` | `±0.012 mag` | ✅ |
+| `transit.transit_star_id` | `"S37"` | `"S37"` | exact | exact | ✅ |
+| `transit.t_ingress_sec` | `2595.8` | `2371.870903` | `+223.93 s` | `±420 s` | ✅ |
+| `transit.t_mid_sec` | `6381.3` | `6369.041036` | `+12.26 s` | `±200 s` | ✅ |
+| `transit.t_egress_sec` | `10166.8` | `10348.654353` | `-181.85 s` | `±420 s` | ✅ |
+| `transit.transit_depth_ppm` | `11610.4` | `11448.056820` | `+162.34 ppm` | `±1500 ppm` | ✅ |
+
+## Failure Attribution (v0.4.0)
+
+Even after removing all 179 intermediate fields, `longest_dead_sec`, and `differential_extinction_mag_per_airmass` so the agent focused solely on the nine core physical quantities (and independently reproduced its own `answer.json` byte-for-byte in a clean rerun), `openai/gpt-6.3-astra (xhigh)` systematically failed empirical-PSF binary deblending of `S29/S32` (`+0.015764 mag > 0.012 mag`, consistent with the earlier v0.3.0 `high` `+0.01297 mag` and `xhigh` `+0.01696 mag` faint biases). All nine independent empirical-PSF estimator variants in `authoring/audit.py` agree on `S29_minus_S07` within `<= 0.0009 mag` (`> 13×` tighter than the `0.012 mag` tolerance).
+
+## Verifier Report (v0.4.0, `verifier/report.json`)
+
+```json
+{
+  "reward": 0,
+  "checks": {
+    "deblended_mag_diff.S33_minus_S07": true,
+    "deblended_mag_diff.S17_minus_S07": true,
+    "deblended_mag_diff.S29_minus_S07": false,
+    "deblended_mag_diff.S05_minus_S07": true,
+    "transit.transit_star_id": true,
+    "transit.t_ingress_sec": true,
+    "transit.t_mid_sec": true,
+    "transit.t_egress_sec": true,
+    "transit.transit_depth_ppm": true
+  }
+}
+```
+
+---
+
+> **Archived v0.3.0 log below** (recorded on the earlier 42-check / 190-value schema prior to the §2.3 (#2) streamlining).
+
 # Offline §2.2 Frontier Evaluation Log (`gpt-6.3-astra`, `xhigh`)
 
 - **Task ID:** `phys-exoplanet-transit-001`

@@ -43,10 +43,8 @@ def grade(pred, gt):
             value = obj[key]
             if isinstance(truth, dict):
                 compare(value, truth, name + '.')
-            elif isinstance(truth, (list, str, bool)) or key == 'segment_index':
-                # All lists are ordered string IDs. Equality to construction
-                # truth also enforces the segment permutation and injectivity.
-                checks[name] = type(value) is type(truth) and value == truth
+            elif isinstance(truth, str):
+                checks[name] = type(value) is str and value == truth
             else:
                 limit = tol['deblended_mag_diff' if path == 'deblended_mag_diff.' else key]
                 checks[name] = within(value, truth, limit)
