@@ -13,7 +13,7 @@ keywords = ["vle", "superhuman-vision", "D02", "robotic-surgery", "stereo-endosc
 [metadata]
 benchmark = "Vision's Last Exam (VLE)"
 domain = "D02 Clinical Medicine"
-capability = "II. Hyper-Capacity"
+capability = "III. Super-Decoding"
 modality = "silent_video"
 source_platform = "zenodo"
 source_id = "10.5281/zenodo.15278516"
